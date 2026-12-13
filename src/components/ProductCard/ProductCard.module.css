@@ -1,0 +1,136 @@
+.productCard {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  color: inherit;
+  text-decoration: none;
+  animation: card-arrive 420ms both;
+  transition: transform 220ms ease;
+}
+
+.productCard:nth-child(4n + 2) { animation-delay: 45ms; }
+.productCard:nth-child(4n + 3) { animation-delay: 90ms; }
+.productCard:nth-child(4n + 4) { animation-delay: 135ms; }
+
+.productCard:hover {
+  transform: translateY(-5px);
+}
+
+.productCard:focus-visible {
+  outline: 3px solid #e76d43;
+  outline-offset: 5px;
+}
+
+.imageWrap {
+  position: relative;
+  display: grid;
+  width: 100%;
+  aspect-ratio: 1 / 0.88;
+  overflow: hidden;
+  place-items: center;
+  background: #f0f2eb;
+}
+
+.imageWrap::after {
+  position: absolute;
+  inset: 0;
+  border: 1px solid rgb(30 40 22 / 5%);
+  content: "";
+  pointer-events: none;
+}
+
+.categoryTag {
+  position: absolute;
+  z-index: 1;
+  right: 10px;
+  bottom: 10px;
+  max-width: calc(100% - 20px);
+  overflow: hidden;
+  padding: 6px 9px;
+  background: #fff;
+  color: #5b654f;
+  font-size: 10px;
+  font-weight: 750;
+  line-height: 1.2;
+  text-overflow: ellipsis;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.infoCont {
+  display: flex;
+  min-height: 82px;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 9px;
+  padding: 14px 2px 8px;
+}
+
+.productTitle {
+  display: -webkit-box;
+  overflow: hidden;
+  color: #292e25;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.price {
+  color: #bd5938;
+  font-size: 15px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+.productImage {
+  width: 76%;
+  height: 76%;
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transition: transform 360ms cubic-bezier(0.2, 0.7, 0.25, 1);
+}
+
+.productCard:hover .productImage {
+  transform: scale(1.06);
+}
+
+.cardAction {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #e1e4dc;
+  padding: 9px 2px 0;
+  color: #778071;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.cardAction span {
+  color: #e76d43;
+  transition: transform 180ms ease;
+}
+
+.productCard:hover .cardAction span {
+  transform: translate(2px, -2px);
+}
+
+@keyframes card-arrive {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .productCard,
+  .productImage,
+  .cardAction span {
+    animation: none;
+    transition: none;
+  }
+}

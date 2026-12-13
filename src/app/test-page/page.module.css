@@ -1,0 +1,26 @@
+.mainCont {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  height: 90vh;
+  button {
+    padding: 10px 15px;
+    cursor: pointer;
+    border-radius: 7px;
+    border: none;
+    min-width: 50px;
+    max-width: 60px;
+    width: 30em;
+  }
+
+  button:hover {
+    background-color: rgb(43, 97, 145);
+    transform: scale(1.7);
+    color: white;
+  }
+
+  h2 {
+    font-size: 4rem;
+  }
+}

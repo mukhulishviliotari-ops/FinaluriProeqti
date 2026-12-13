@@ -1,0 +1,962 @@
+[
+  {
+    "id": 1,
+    "title": "სმარტფონი Galaxy S25 Ultra",
+    "description": "ფლაგმანური სმარტფონი 200MP კამერით, 12GB ოპერატიული მეხსიერებით და 512GB შიდა მეხსიერებით.",
+    "price": 3499,
+    "category": "ელექტრონიკა",
+    "image": "https://images.unsplash.com/photo-1738830274216-20f63b8a0c02?q=80&w=1032&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D"
+  },
+  {
+    "id": 2,
+    "title": "ლეპტოპი MacBook Air M3",
+    "description": "ულტრათხელი 13-ინჩიანი ლეპტოპი Apple M3 ჩიპით, 16GB RAM და 512GB SSD.",
+    "price": 4199,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/thumbnail.webp"
+  },
+  {
+    "id": 3,
+    "title": "უსადენო ყურსასმენი Sony WH-1000XM5",
+    "description": "ხმაურის აქტიური ჩახშობის ფუნქციით და 30 საათამდე მუშაობის დროით.",
+    "price": 949,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/thumbnail.webp"
+  },
+  {
+    "id": 4,
+    "title": "სმარტ საათი Apple Watch Series 10",
+    "description": "ჯანმრთელობის მონიტორინგი, ECG სენსორი და წყალგაუმტარი კორპუსი.",
+    "price": 1399,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/thumbnail.webp"
+  },
+  {
+    "id": 5,
+    "title": "პლანშეტი iPad Pro 11",
+    "description": "Liquid Retina ეკრანი, M4 პროცესორი და Apple Pencil Pro-ს მხარდაჭერა.",
+    "price": 3199,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/thumbnail.webp"
+  },
+  {
+    "id": 6,
+    "title": "პორტატული დინამიკი JBL Charge 5",
+    "description": "ძლიერი ბასი, IP67 წყალგაუმტარობა და ჩაშენებული Powerbank ფუნქცია.",
+    "price": 499,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/1.webp"
+  },
+  {
+    "id": 7,
+    "title": "გეიმინგ მონიტორი ASUS ROG 27\"",
+    "description": "QHD 240Hz IPS პანელი 1ms რეაგირების დროით და G-Sync მხარდაჭერით.",
+    "price": 1650,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/thumbnail.webp"
+  },
+  {
+    "id": 8,
+    "title": "მექანიკური კლავიატურა Keychron K2",
+    "description": "უსადენო მექანიკური კლავიატურა RGB განათებით და Gateron Brown სვიჩებით.",
+    "price": 320,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magSafe-charger/thumbnail.webp"
+  },
+  {
+    "id": 9,
+    "title": "უსადენო მაუსი Logitech MX Master 3S",
+    "description": "ერგონომიული დიზაინი, 8000 DPI სენსორი და უხმო ღილაკები.",
+    "price": 349,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/thumbnail.webp"
+  },
+  {
+    "id": 10,
+    "title": "სათამაშო კონსოლი PlayStation 5 Slim",
+    "description": "1TB SSD მეხსიერება, 4K 120Hz მხარდაჭერა და DualSense უსადენო კონტროლერი.",
+    "price": 1699,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/thumbnail.webp"
+  },
+  {
+    "id": 11,
+    "title": "ელექტრონული წიგნების წამკითხველი Kindle Paperwhite",
+    "description": "6.8-ინჩიანი ანტირეფლექსური ეკრანი რეგულირებადი თბილი განათებით.",
+    "price": 549,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/tablets/ipad-mini-2021-starlight/1.webp"
+  },
+  {
+    "id": 12,
+    "title": "ექშენ კამერა GoPro HERO13 Black",
+    "description": "5.3K ვიდეო გადაღება, HyperSmooth 6.0 სტაბილიზაცია და წყალგაუმტარი კორპუსი.",
+    "price": 1450,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/2.webp"
+  },
+  {
+    "id": 13,
+    "title": "დრონი DJI Mini 4 Pro",
+    "description": "249 გრამზე მსუბუქი დრონი 4K HDR კამერით და 360-გრადუსიანი დაბრკოლებების სენსორით.",
+    "price": 2890,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/thumbnail.webp"
+  },
+  {
+    "id": 14,
+    "title": "გარე მყარი დისკი Samsung T7 Shield 2TB",
+    "description": "მაღალსიჩქარიანი პორტატული SSD დარტყმაგამძლე და წყალგაუმტარი კორპუსით.",
+    "price": 580,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-magSafe-charger/1.webp"
+  },
+  {
+    "id": 15,
+    "title": "ვებკამერა Logitech Brio 4K",
+    "description": "ულტრა HD გარჩევადობა, HDR მხარდაჭერა და ორმაგი მიკროფონი ხმაურის ჩახშობით.",
+    "price": 620,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/thumbnail.webp"
+  },
+  {
+    "id": 16,
+    "title": "Wi-Fi 6 როუტერი TP-Link Archer AX73",
+    "description": "ორსიხშირიანი გიგაბიტიანი როუტერი 6 ანტენით მაღალი სიჩქარისა და სტაბილურობისთვის.",
+    "price": 389,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-white/thumbnail.webp"
+  },
+  {
+    "id": 17,
+    "title": "პორტატული დამტენი Anker PowerCore 20000mAh",
+    "description": "სწრაფი დატენვის ტექნოლოგია USB-C Power Delivery პორტით.",
+    "price": 185,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/samsung-galaxy-s7-edge/thumbnail.webp"
+  },
+  {
+    "id": 18,
+    "title": "სმარტ ტელევიზორი LG OLED C4 55\"",
+    "description": "4K OLED evo ეკრანი Dolby Vision და Dolby Atmos ტექნოლოგიებით.",
+    "price": 4299,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/apple-macbook-pro-14-inch-space-grey/1.webp"
+  },
+  {
+    "id": 19,
+    "title": "მიკროფონი Blue Yeti USB",
+    "description": "პროფესიონალური კონდენსატორული მიკროფონი სტრიმინგისა და პოდკასტებისთვის.",
+    "price": 430,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/1.webp"
+  },
+  {
+    "id": 20,
+    "title": "უსადენო ყურსასმენი AirPods Pro 2",
+    "description": "ადაპტური ხმაურის ჩახშობა, სივრცითი აუდიო და MagSafe დამტენი ქეისი.",
+    "price": 820,
+    "category": "ელექტრონიკა",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods/1.webp"
+  },
+  {
+    "id": 21,
+    "title": "კლასიკური თეთრი მაისური",
+    "description": "100% ორგანული ბამბისგან დამზადებული ყოველდღიური თავისუფალი სტილის მაისური.",
+    "price": 45,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/blue-&-black-check-shirt/thumbnail.webp"
+  },
+  {
+    "id": 22,
+    "title": "მამაკაცის ჯინსის შარვალი Slim Fit",
+    "description": "ელასტიური დენიმი მუქ ლურჯ ფერში, კომფორტული ყოველდღიური ტარებისთვის.",
+    "price": 129,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-short-sleeve-shirt/thumbnail.webp"
+  },
+  {
+    "id": 23,
+    "title": "ქალის ტყავის ქურთუკი",
+    "description": "ეკო-ტყავის თანამედროვე დიზაინის ქურთუკი მეტალის ელვა-შესაკრავებით.",
+    "price": 210,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/tops/blue-frock/thumbnail.webp"
+  },
+  {
+    "id": 24,
+    "title": "სპორტული ჰუდი კაპიუშონით",
+    "description": "თბილი ფლისის სარჩულით და წინა ჯიბით, იდეალურია გრილი ამინდისთვის.",
+    "price": 95,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/tops/tangerine-buzz/thumbnail.webp"
+  },
+  {
+    "id": 25,
+    "title": "სარბენი ბოტასი Nike Air Zoom",
+    "description": "მსუბუქი სუნთქვადი ბადისებრი ზედაპირი და რბილი ამორტიზაციის ძირი.",
+    "price": 340,
+    "category": "ფეხსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/thumbnail.webp"
+  },
+  {
+    "id": 26,
+    "title": "კლასიკური ტყავის ფეხსაცმელი",
+    "description": "ნატურალური ტყავის ხელნაკეთი ფეხსაცმელი საქმიანი და ოფიციალური შეხვედრებისთვის.",
+    "price": 280,
+    "category": "ფეხსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/sports-sneakers-off-white-&-red/thumbnail.webp"
+  },
+  {
+    "id": 27,
+    "title": "ქალის საზაფხულო კაბა",
+    "description": "მსუბუქი სელისა და ბამბის ნაზავი ყვავილოვანი პრინტით.",
+    "price": 115,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/black-halo-dress/thumbnail.webp"
+  },
+  {
+    "id": 28,
+    "title": "ზამთრის თბილი ქურთუკი პარკა",
+    "description": "წყალგაუმტარი და ქარგაუმტარი ზედაპირი ხელოვნური ბეწვის საყელოთი.",
+    "price": 390,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-black-skirt/thumbnail.webp"
+  },
+  {
+    "id": 29,
+    "title": "ყოველდღიური კედები Adidas Stan Smith",
+    "description": "მინიმალისტური თეთრი დიზაინი მწვანე დეტალებით.",
+    "price": 260,
+    "category": "ფეხსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/puma-future-rider-trainers/thumbnail.webp"
+  },
+  {
+    "id": 30,
+    "title": "მამაკაცის სელის პერანგი",
+    "description": "გრილი და კომფორტული გრძელმკლავიანი პერანგი ზაფხულის სეზონისთვის.",
+    "price": 89,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/gigabyte-aorus-mens-tshirt/thumbnail.webp"
+  },
+  {
+    "id": 31,
+    "title": "ნაქსოვი შალის სვიტერი",
+    "description": "რბილი მერინოსის შალისგან დამზადებული მაღალყელიანი სვიტერი.",
+    "price": 145,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/tops/girl-summer-cool-dress/thumbnail.webp"
+  },
+  {
+    "id": 32,
+    "title": "სპორტული შარვალი ჯოგერი",
+    "description": "ელასტიური წელით და მანჟეტებით, კომფორტული ვარჯიშისა და დასვენებისთვის.",
+    "price": 75,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shirts/man-plaids-shirt/thumbnail.webp"
+  },
+  {
+    "id": 33,
+    "title": "სალაშქრო წყალგაუმტარი ბათინკი",
+    "description": "Gore-Tex მემბრანით და Vibram ძირით რთული რელიეფისთვის.",
+    "price": 420,
+    "category": "ფეხსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-shoes/nike-air-jordan-1-red-and-black/1.webp"
+  },
+  {
+    "id": 34,
+    "title": "ქალის კლასიკური პიჯაკი",
+    "description": "ელეგანტური სილუეტის პიჯაკი კრემისფერ ტონალობაში.",
+    "price": 175,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/womens-dresses/corset-with-mesh/thumbnail.webp"
+  },
+  {
+    "id": 35,
+    "title": "ბამბის წინდების ნაკრები (5 წყვილი)",
+    "description": "მაღალი ხარისხის სუნთქვადი წინდები ყოველდღიური გამოყენებისთვის.",
+    "price": 25,
+    "category": "ტანსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/tops/watch-stripe-top/thumbnail.webp"
+  },
+  {
+    "id": 36,
+    "title": "საზაფხულო ტყავის სანდლები",
+    "description": "ორთოპედიული ძირით და რეგულირებადი შესაკრავებით.",
+    "price": 135,
+    "category": "ფეხსაცმელი",
+    "image": "https://cdn.dummyjson.com/product-images/womens-shoes/black-&-brown-slipper/thumbnail.webp"
+  },
+  {
+    "id": 37,
+    "title": "მამაკაცის კლასიკური ქამარი",
+    "description": "ნატურალური შავი ტყავის ქამარი მეტალის ბალთით.",
+    "price": 65,
+    "category": "აქსესუარები",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/longines-master-collection/thumbnail.webp"
+  },
+  {
+    "id": 38,
+    "title": "მზის სათვალე Ray-Ban Wayfarer",
+    "description": "პოლარიზებული ლინზები 100%-იანი UV დაცვით.",
+    "price": 410,
+    "category": "აქსესუარები",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/thumbnail.webp"
+  },
+  {
+    "id": 39,
+    "title": "ქალის ტყავის ჩანთა",
+    "description": "ტევადი და ელეგანტური მხარზე გადასაკიდი ჩანთა შიდა განყოფილებებით.",
+    "price": 240,
+    "category": "აქსესუარები",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/blue-women's-handbag/thumbnail.webp"
+  },
+  {
+    "id": 40,
+    "title": "ლეპტოპის ზურგჩანთა Samsonite",
+    "description": "წყალგაუმტარი ქსოვილი, USB პორტი და დამცავი განყოფილება 16-ინჩიანი ლეპტოპისთვის.",
+    "price": 295,
+    "category": "აქსესუარები",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/hesitation-maxi-leather/thumbnail.webp"
+  },
+  {
+    "id": 41,
+    "title": "ესპრესოს ყავის აპარატი De'Longhi",
+    "description": "15 ბარი წნევა, რძის ამომყვანი სისტემა და უჟანგავი ფოლადის კორპუსი.",
+    "price": 680,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/thumbnail.webp"
+  },
+  {
+    "id": 42,
+    "title": "რობოტი მტვერსასრუტი Roborock S8",
+    "description": "სველი და მშრალი წმენდის ფუნქცია, LiDAR ნავიგაცია და მობილური აპლიკაციით მართვა.",
+    "price": 1590,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/thumbnail.webp"
+  },
+  {
+    "id": 43,
+    "title": "აეროგრილი Philips Airfryer XXL",
+    "description": "ჯანსაღი მომზადება ცხიმის გარეშე, 7.2 ლიტრიანი მოცულობა და ციფრული ეკრანი.",
+    "price": 520,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/thumbnail.webp"
+  },
+  {
+    "id": 44,
+    "title": "ელექტრო ჩაიდანი Bosch",
+    "description": "1.7 ლიტრი მოცულობა, 2400W სიმძლავრე და ტემპერატურის რეგულირების ფუნქცია.",
+    "price": 145,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/1.webp"
+  },
+  {
+    "id": 45,
+    "title": "ბლენდერი NutriBullet Pro 900",
+    "description": "მძლავრი ძრავი სმუზის, თხილეულის და ყინულის სწრაფი დაქუცმაცებისთვის.",
+    "price": 275,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/lemon-squeezer/thumbnail.webp"
+  },
+  {
+    "id": 46,
+    "title": "ქვაბებისა და ტაფების ნაკრები Tefal (10 ცალი)",
+    "description": "მიწვის საწინააღმდეგო ტიტანის საფარი, თავსებადია ინდუქციურ ქურებთან.",
+    "price": 490,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/fine-mesh-strainer/thumbnail.webp"
+  },
+  {
+    "id": 47,
+    "title": "ჰაერის გამწმენდი Xiaomi Smart Air Purifier 4",
+    "description": "HEPA ფილტრი, რომელიც ასუფთავებს ჰაერს ალერგენების, მტვრისა და სუნისგან.",
+    "price": 460,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-1/thumbnail.webp"
+  },
+  {
+    "id": 48,
+    "title": "ორთქლის უთო Braun TexStyle 7",
+    "description": "კერამიკული ძირი, ძლიერი ორთქლის დარტყმა და წვეთების საწინააღმდეგო სისტემა.",
+    "price": 215,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/thumbnail.webp"
+  },
+  {
+    "id": 49,
+    "title": "სატინის თეთრეულის კომპლექტი (ორსაწოლიანი)",
+    "description": "100% ეგვიპტური ბამბა, რბილი და გამძლე ქსოვილი.",
+    "price": 180,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/thumbnail.webp"
+  },
+  {
+    "id": 50,
+    "title": "ორთოპედიული ბალიში Memory Foam",
+    "description": "მეხსიერების ქაფი, რომელიც იმეორებს კისრისა და თავის ფორმას.",
+    "price": 95,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/annibale-colombo-bed/1.webp"
+  },
+  {
+    "id": 51,
+    "title": "სამზარეულოს დანების ნაკრები (6 ცალი)",
+    "description": "მაღალი ნახშირბადის უჟანგავი ფოლადის პირები ხის სადგამით.",
+    "price": 165,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chef-knife/thumbnail.webp"
+  },
+  {
+    "id": 52,
+    "title": "მაგიდის სანათი LED სენსორული",
+    "description": "განათების 3 რეჟიმი, სიკაშკაშის რეგულირება და USB დამტენი პორტი.",
+    "price": 78,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-2/thumbnail.webp"
+  },
+  {
+    "id": 53,
+    "title": "მინის კონტეინერების ნაკრები (5 ცალი)",
+    "description": "ჰერმეტული თავსახურებით, უსაფრთხოა მიკროტალღურ ღუმელსა და საყინულეში.",
+    "price": 55,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/glass-bowl/thumbnail.webp"
+  },
+  {
+    "id": 54,
+    "title": "თერმოსი Stanley Classic 1L",
+    "description": "ინარჩუნებს სასმელის ტემპერატურას 24 საათის განმავლობაში.",
+    "price": 130,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/insulated-water-bottle/thumbnail.webp"
+  },
+  {
+    "id": 55,
+    "title": "ტოსტერი Smeg 2 ნაჭრიანი",
+    "description": "რეტრო დიზაინი, 6 დონის შებრაწვის რეჟიმი და ნამცეცების უჯრა.",
+    "price": 440,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/toaster/thumbnail.webp"
+  },
+  {
+    "id": 56,
+    "title": "აბაზანის პირსახოცების ნაკრები (3 ცალი)",
+    "description": "მაღალი სიმკვრივის ფუმფულა ბამბის პირსახოცები.",
+    "price": 68,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/thumbnail.webp"
+  },
+  {
+    "id": 57,
+    "title": "არომა დიფუზორი და ჰაერის დამატენიანებელი",
+    "description": "ულტრაბგერითი ტექნოლოგია, უხმო მუშაობა და ღამის განათება.",
+    "price": 85,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/decoration-swing/1.webp"
+  },
+  {
+    "id": 58,
+    "title": "სამზარეულოს ელექტრო სასწორი",
+    "description": "სიზუსტე 1 გრამამდე, LCD ეკრანი და ტარის განულების ფუნქცია.",
+    "price": 35,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/wooden-rolling-pin/thumbnail.webp"
+  },
+  {
+    "id": 59,
+    "title": "ყავის საფქვავი Baratza Encore",
+    "description": "კონუსური ფოლადის პირები 40 სხვადასხვა დაფქვის პარამეტრით.",
+    "price": 480,
+    "category": "სახლი და სამზარეულო",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/black-aluminium-cup/2.webp"
+  },
+  {
+    "id": 60,
+    "title": "საოფისე ერგონომიული სავარძელი",
+    "description": "სუნთქვადი ბადისებრი ზურგი, წელის საყრდენი და რეგულირებადი სახელურები.",
+    "price": 550,
+    "category": "ავეჯი",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/thumbnail.webp"
+  },
+  {
+    "id": 61,
+    "title": "დამატენიანებელი სახის კრემი CeraVe",
+    "description": "კერამიდებითა და ჰიალურონის მჟავით მშრალი და ნორმალური კანისთვის.",
+    "price": 48,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-cream/thumbnail.webp"
+  },
+  {
+    "id": 62,
+    "title": "მზისგან დამცავი ფლუიდი La Roche-Posay SPF50+",
+    "description": "ულტრამსუბუქი ტექსტურა, იცავს UVA და UVB სხივებისგან თეთრი კვალის გარეშე.",
+    "price": 65,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/eyelash-serum/thumbnail.webp"
+  },
+  {
+    "id": 63,
+    "title": "თმის ფენი Dyson Supersonic",
+    "description": "სწრაფი გაშრობა თმის გადახურების გარეშე, მოყვება 5 მაგნიტური საცმი.",
+    "price": 1490,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/thumbnail.webp"
+  },
+  {
+    "id": 64,
+    "title": "ელექტრო კბილის ჯაგრისი Oral-B iO Series 7",
+    "description": "ხელოვნური ინტელექტით წმენდის კონტროლი, წნევის სენსორი და 5 რეჟიმი.",
+    "price": 420,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-cream/1.webp"
+  },
+  {
+    "id": 65,
+    "title": "წვერის ტრიმერი Philips OneBlade Pro",
+    "description": "პარსვა, შესწორება და კონტურის შექმნა ნებისმიერი სიგრძის თმისთვის.",
+    "price": 175,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/thumbnail.webp"
+  },
+  {
+    "id": 66,
+    "title": "ვიტამინი C სახის შრატი The Ordinary",
+    "description": "აუმჯობესებს კანის ტონს, ანიჭებს ბზინვარებას და იცავს თავისუფალი რადიკალებისგან.",
+    "price": 42,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/eyelash-serum/1.webp"
+  },
+  {
+    "id": 67,
+    "title": "პარფიუმი Bleu de Chanel 100ml",
+    "description": "მამაკაცის მერქნოვან-არომატული სუნამო გამყოლი შლეიფით.",
+    "price": 460,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/chanel-coco-noir-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 68,
+    "title": "ქალის სუნამო Yves Saint Laurent Libre 90ml",
+    "description": "ყვავილოვანი არომატი ლავანდის, ფორთოხლის ყვავილისა და ვანილის ნოტებით.",
+    "price": 430,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/dior-jadore/thumbnail.webp"
+  },
+  {
+    "id": 69,
+    "title": "აღმდგენი თმის ნიღაბი Olaplex No.8",
+    "description": "ღრმა დატენიანება, სიგლუვე და ბზინვარება დაზიანებული თმისთვის.",
+    "price": 98,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/thumbnail.webp"
+  },
+  {
+    "id": 70,
+    "title": "სახის დასაბანი გელი Bioderma Sebium",
+    "description": "ნაზად ასუფთავებს კანს ზედმეტი ცხიმისგან გამოშრობის გარეშე.",
+    "price": 45,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-cream/2.webp"
+  },
+  {
+    "id": 71,
+    "title": "თმის უთო GHD Platinum+",
+    "description": "ინტელექტუალური სითბოს კონტროლი 185°C ოპტიმალურ ტემპერატურაზე.",
+    "price": 690,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/thumbnail.webp"
+  },
+  {
+    "id": 72,
+    "title": "ტანის დამატენიანებელი ლოსიონი Neutrogena",
+    "description": "ნორვეგიული ფორმულა მყისიერი შეწოვითა და 48-საათიანი დატენიანებით.",
+    "price": 32,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/skin-care/olay-ultra-moisture-cream/3.webp"
+  },
+  {
+    "id": 73,
+    "title": "მიცელარული წყალი Garnier 400ml",
+    "description": "მაკიაჟის ეფექტური მოცილება მგრძნობიარე კანისთვისაც კი.",
+    "price": 18,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/calvin-klein-ck-one/thumbnail.webp"
+  },
+  {
+    "id": 74,
+    "title": "წამწამების ტუში Maybelline Sky High",
+    "description": "უსაზღვრო სიგრძე და მოცულობა ბამბუკის ექსტრაქტით.",
+    "price": 34,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/thumbnail.webp"
+  },
+  {
+    "id": 75,
+    "title": "ხელის კრემი L'Occitane Shea Butter",
+    "description": "20% შიის კარაქით გამდიდრებული მკვებავი კრემი მშრალი ხელებისთვის.",
+    "price": 75,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"
+  },
+  {
+    "id": 76,
+    "title": "ეპილატორი Braun Silk-épil 9",
+    "description": "ფართო მბრუნავი თავაკი, მშრალი და სველი გამოყენების შესაძლებლობა.",
+    "price": 450,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/1.webp"
+  },
+  {
+    "id": 77,
+    "title": "თმის ზეთი Moroccanoil Treatment 100ml",
+    "description": "არგანის ზეთზე დაფუძნებული ფორმულა თმის დასარბილებლად და ბზინვარებისთვის.",
+    "price": 135,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/fragrances/gucci-bloom-eau-de/thumbnail.webp"
+  },
+  {
+    "id": 78,
+    "title": "ირიგატორი Waterpik Ultra",
+    "description": "პირის ღრუს პროფესიონალური ჰიგიენისთვის წყლის წნევის 10 რეჟიმით.",
+    "price": 260,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-nail-polish/1.webp"
+  },
+  {
+    "id": 79,
+    "title": "ტუჩის ბალზამი Carmex Classic",
+    "description": "ამშვიდებს, ატენიანებს და იცავს დახეთქილ ტუჩებს.",
+    "price": 12,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/red-lipstick/1.webp"
+  },
+  {
+    "id": 80,
+    "title": "სახის მასაჟორი როლერი ნეფრიტის ქვით",
+    "description": "აუმჯობესებს სისხლის მიმოქცევას და ამცირებს შეშუპებას.",
+    "price": 38,
+    "category": "სილამაზე და თავის მოვლა",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/essence-mascara-lash-princess/1.webp"
+  },
+  {
+    "id": 81,
+    "title": "იოგას ხალიჩა TPE 6მმ",
+    "description": "მოცურების საწინააღმდეგო ორმხრივი ზედაპირი სატარებელი თასმით.",
+    "price": 65,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/thumbnail.webp"
+  },
+  {
+    "id": 82,
+    "title": "რეგულირებადი ჰანტელების წყვილი (2x15კგ)",
+    "description": "კომპაქტური დიზაინი წონის სწრაფი შეცვლის მექანიზმით.",
+    "price": 380,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/thumbnail.webp"
+  },
+  {
+    "id": 83,
+    "title": "ველოსიპედი მთის Trek Marlin 7",
+    "description": "ალუმინის ჩარჩო, 29-ინჩიანი ბორბლები და ჰიდრავლიკური დისკური მუხრუჭები.",
+    "price": 2450,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/thumbnail.webp"
+  },
+  {
+    "id": 84,
+    "title": "ფიტნეს რეზინების ნაკრები (5 დონე)",
+    "description": "ნატურალური ლატექსის ესპანდერები სხვადასხვა წინააღმდეგობით.",
+    "price": 35,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/thumbnail.webp"
+  },
+  {
+    "id": 85,
+    "title": "პროტეინი Optimum Nutrition Gold Standard 2.27კგ",
+    "description": "შრატის პროტეინის იზოლატი კუნთოვანი მასის აღდგენისა და ზრდისთვის.",
+    "price": 240,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/thumbnail.webp"
+  },
+  {
+    "id": 86,
+    "title": "სპორტული წყლის ბოთლი 1 ლიტრი",
+    "description": "BPA-ის გარეშე დამზადებული დარტყმაგამძლე ბოთლი დროის მონიშვნებით.",
+    "price": 28,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/thumbnail.webp"
+  },
+  {
+    "id": 87,
+    "title": "სახტუნაო თოკი ფოლადის ბაგირით",
+    "description": "საკისრებზე მბრუნავი სახელურები სწრაფი კარდიო ვარჯიშისთვის.",
+    "price": 24,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/thumbnail.webp"
+  },
+  {
+    "id": 88,
+    "title": "სარბენი ბილიკი დასაკეცი",
+    "description": "მაქსიმალური სიჩქარე 14 კმ/სთ, LED დისპლეი და ამორტიზაციის სისტემა.",
+    "price": 1350,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/thumbnail.webp"
+  },
+  {
+    "id": 89,
+    "title": "კემპინგის კარავი 3-ადგილიანი",
+    "description": "წყალგაუმტარი ორმაგი ტენტი, სწრაფი აწყობა და მსუბუქი კონსტრუქცია.",
+    "price": 290,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/american-football/1.webp"
+  },
+  {
+    "id": 90,
+    "title": "საძილე ტომარა ზამთრის",
+    "description": "კომფორტის ტემპერატურა -5°C-მდე, წყალამრიდი გარე საფარით.",
+    "price": 160,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-bat/thumbnail.webp"
+  },
+  {
+    "id": 91,
+    "title": "ფეხბურთის ბურთი Adidas Champions League",
+    "description": "ოფიციალური ზომის და წონის ბურთი თერმულად შედუღებული პანელებით.",
+    "price": 110,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/soccer-ball/thumbnail.webp"
+  },
+  {
+    "id": 92,
+    "title": "კალათბურთის ბურთი Spalding NBA",
+    "description": "კომპოზიტური ტყავის ზედაპირი დარბაზისა და ქუჩის მოედნებისთვის.",
+    "price": 95,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/basketball/1.webp"
+  },
+  {
+    "id": 93,
+    "title": "ჩოგბურთის ჩოგანი Wilson Blade",
+    "description": "გრაფიტის კონსტრუქცია ბურთის უკეთესი კონტროლისა და სიმძლავრისთვის.",
+    "price": 490,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-racket/thumbnail.webp"
+  },
+  {
+    "id": 94,
+    "title": "მასაჟის როლიკი Foam Roller",
+    "description": "კუნთების დაძაბულობის მოსახსნელად ვარჯიშის შემდეგ.",
+    "price": 45,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/tennis-ball/1.webp"
+  },
+  {
+    "id": 95,
+    "title": "საცურაო სათვალე Speedo Biofuse",
+    "description": "დაორთქვლის საწინააღმდეგო ლინზები და რბილი სილიკონის ჩარჩო.",
+    "price": 58,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sunglasses/black-sun-glasses/1.webp"
+  },
+  {
+    "id": 96,
+    "title": "კრივის ხელთათმანები Everlast 12oz",
+    "description": "მაღალი სიმკვრივის ქაფი ხელისა და მაჯის საიმედო დაცვისთვის.",
+    "price": 120,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/baseball-ball/1.webp"
+  },
+  {
+    "id": 97,
+    "title": "სალაშქრო ზურგჩანთა Osprey 40L",
+    "description": "ვენტილირებადი ზურგის სისტემა და ჩაშენებული საწვიმარი.",
+    "price": 440,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/womens-bags/hesitation-maxi-leather/1.webp"
+  },
+  {
+    "id": 98,
+    "title": "სკეიტბორდი კლასიკური კანადური ნეკერჩხლის",
+    "description": "7-ფენიანი ხის დეკი, ალუმინის ღერძები და ABEC-7 საკისრები.",
+    "price": 185,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-bat/1.webp"
+  },
+  {
+    "id": 99,
+    "title": "ველოსიპედის ჩაფხუტი Giro",
+    "description": "მსუბუქი და აეროდინამიკური კონსტრუქცია 22 სავენტილაციო ხვრელით.",
+    "price": 155,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/volleyball/1.webp"
+  },
+  {
+    "id": 100,
+    "title": "პულსოქსიმეტრი და სპორტული სამაჯური Xiaomi Band 9",
+    "description": "AMOLED ეკრანი, გულისცემისა და ძილის მონიტორინგი 21 დღემდე ბატარეით.",
+    "price": 135,
+    "category": "სპორტი და ფიტნესი",
+    "image": "https://cdn.dummyjson.com/product-images/mens-watches/brown-leather-belt-watch/1.webp"
+  },
+  {
+    "id": 101,
+    "title": "წიგნი: ატომური ჩვევები - ჯეიმს ქლირი",
+    "description": "პრაქტიკული გზამკვლევი იმის შესახებ, თუ როგორ ჩამოვიყალიბოთ კარგი ჩვევები.",
+    "price": 29,
+    "category": "წიგნები",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/family-tree-photo-frame/1.webp"
+  },
+  {
+    "id": 102,
+    "title": "წიგნი: საპიენსი - იუვალ ნოახ ჰარარი",
+    "description": "კაცობრიობის მოკლე ისტორია ქვის ხანიდან ოცდამეერთე საუკუნემდე.",
+    "price": 34,
+    "category": "წიგნები",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-1/1.webp"
+  },
+  {
+    "id": 103,
+    "title": "წიგნი: დიუნი - ფრენკ ჰერბერტი",
+    "description": "სამეცნიერო ფანტასტიკის კლასიკა პლანეტა არაკისის შესახებ.",
+    "price": 38,
+    "category": "წიგნები",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/house-showpiece-2/1.webp"
+  },
+  {
+    "id": 104,
+    "title": "წიგნი: 1984 - ჯორჯ ორუელი",
+    "description": "დისტოპიური რომანი ტოტალიტარული საზოგადოებისა და თავისუფლების შესახებ.",
+    "price": 22,
+    "category": "წიგნები",
+    "image": "https://cdn.dummyjson.com/product-images/home-decoration/plant-pot/1.webp"
+  },
+  {
+    "id": 105,
+    "title": "წიგნი: სუფთა კოდი (Clean Code) - რობერტ მარტინი",
+    "description": "სახელმძღვანელო პროგრამისტებისთვის ხარისხიანი კოდის წერის შესახებ.",
+    "price": 85,
+    "category": "წიგნები",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/huawei-matebook-x-pro/1.webp"
+  },
+  {
+    "id": 106,
+    "title": "კონსტრუქტორი LEGO Technic Porsche 911",
+    "description": "1580 დეტალისგან შემდგარი საკოლექციო მოდელი მოძრავი მექანიზმებით.",
+    "price": 540,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/red-car/thumbnail.webp"
+  },
+  {
+    "id": 107,
+    "title": "სამაგიდო თამაში კატანი (Catan)",
+    "description": "სტრატეგიული თამაში რესურსების მოპოვებასა და კუნძულის ათვისებაზე 3-4 მოთამაშისთვის.",
+    "price": 125,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/golf-ball/1.webp"
+  },
+  {
+    "id": 108,
+    "title": "ხის ჭადრაკის ნაკრები მაგნიტური",
+    "description": "ხელნაკეთი დასაკეცი დაფა და მოჩუქურთმებული ფიგურები.",
+    "price": 95,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/furniture/knoll-saarinen-executive-conference-chair/1.webp"
+  },
+  {
+    "id": 109,
+    "title": "პაზლი 2000 ნაწილიანი - მსოფლიო რუკა",
+    "description": "მაღალი ხარისხის მუყაოს პაზლი უფროსებისა და ბავშვებისთვის.",
+    "price": 48,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/bamboo-spatula/1.webp"
+  },
+  {
+    "id": 110,
+    "title": "სამაგიდო თამაში მონოპოლია კლასიკური",
+    "description": "უძრავი ქონებით ვაჭრობის ცნობილი ოჯახური თამაში.",
+    "price": 89,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/cricket-ball/1.webp"
+  },
+  {
+    "id": 111,
+    "title": "აკუსტიკური გიტარა Yamaha F310",
+    "description": "სრული ზომის გიტარა ნაძვისა და მერანტის ხის კორპუსით დამწყებთათვის.",
+    "price": 590,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-airpods-max-silver/2.webp"
+  },
+  {
+    "id": 112,
+    "title": "ვინილის ფირსაკრავი Audio-Technica AT-LP60X",
+    "description": "სრულად ავტომატური ფირსაკრავი ჩაშენებული ფონო-პრეამპით.",
+    "price": 640,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/apple-homepod-mini-white/1.webp"
+  },
+  {
+    "id": 113,
+    "title": "სახატავი ნაკრები პროფესიონალური (72 ფერი)",
+    "description": "აკვარელის ფანქრები, ფუნჯები და ესკიზების რვეული მეტალის ყუთში.",
+    "price": 75,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/beauty/eyeshadow-palette-with-mirror/2.webp"
+  },
+  {
+    "id": 114,
+    "title": "უკულელე სოპრანო Kala",
+    "description": "მაჰაგონის ხის კორპუსი თბილი და სუფთა ჟღერადობისთვის.",
+    "price": 195,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/mobile-accessories/beats-flex-wireless-earphones/2.webp"
+  },
+  {
+    "id": 115,
+    "title": "ტელესკოპი Celestron AstroMaster",
+    "description": "ასტრონომიული ტელესკოპი მთვარისა და პლანეტების დასაკვირვებლად.",
+    "price": 780,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/new-dell-xps-13-9300-laptop/1.webp"
+  },
+  {
+    "id": 116,
+    "title": "რადიომართვადი მანქანა Off-Road 4x4",
+    "description": "მაღალი გამავლობის მანქანა ამორტიზატორებით და დატენვადი ბატარეით.",
+    "price": 165,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/vehicle/red-car/1.webp"
+  },
+  {
+    "id": 117,
+    "title": "ფოტოაპარატი მყისიერი ბეჭდვის Fujifilm Instax Mini 12",
+    "description": "ავტომატური ექსპოზიცია და სელფის რეჟიმი მომენტალური ფოტოებისთვის.",
+    "price": 310,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/smartphones/iphone-5s/3.webp"
+  },
+  {
+    "id": 118,
+    "title": "კალიგრაფიის ნაკრები ბუმბულის კალმით",
+    "description": "სასაჩუქრე ყუთი მელნითა და 5 სხვადასხვა ზომის მეტალის წვერით.",
+    "price": 65,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/kitchen-accessories/chef-knife/1.webp"
+  },
+  {
+    "id": 119,
+    "title": "სამაგიდო თამაში Uno Flip",
+    "description": "კლასიკური კარტის თამაშის ახალი ვერსია ორმხრივი ბარათებით.",
+    "price": 28,
+    "category": "სათამაშოები",
+    "image": "https://cdn.dummyjson.com/product-images/sports-accessories/soccer-ball/1.webp"
+  },
+  {
+    "id": 120,
+    "title": "ციფრული პიანინო Casio Privia PX-S1100",
+    "description": "88 კლავიშიანი კომპაქტური ციფრული პიანინო ჩაქუჩისებრი მექანიკით და Bluetooth აუდიოთი.",
+    "price": 2150,
+    "category": "მუსიკა და ჰობი",
+    "image": "https://cdn.dummyjson.com/product-images/laptops/lenovo-yoga-920/1.webp"
+  }
+]
