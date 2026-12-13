@@ -34,7 +34,7 @@
   line-height: 1.8;
 }
 
-.shopLink {
+.communityLink {
   display: inline-flex;
   min-height: 48px;
   align-items: center;
@@ -47,8 +47,8 @@
   text-decoration: none;
 }
 
-.shopLink span { color: #bd5938; font-size: 17px; }
-.shopLink:hover { background: #cfe45b; }
+.communityLink span { color: #bd5938; font-size: 17px; }
+.communityLink:hover { background: #cfe45b; }
 
 .values {
   display: grid;

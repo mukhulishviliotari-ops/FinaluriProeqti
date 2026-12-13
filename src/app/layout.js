@@ -1,7 +1,6 @@
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
 import Header from "@/components/Header/Header";
-import Footer from "@/components/Footer/Footer";
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
@@ -15,20 +14,18 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "Good Things, Found | Common Good",
-    template: "%s | Common Good",
+    default: "პროსტა მაღაზია | პატარა ამბები",
+    template: "%s | პროსტა მაღაზია",
   },
-  description:
-    "A thoughtful mix of useful pieces, small pleasures, and things worth keeping around.",
+  description: "სურათები, ფიქრები და პატარა ამბები ყოველდღიურობიდან.",
 };
 
 export default function RootLayout({ children }) {
   return (
-    <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
+    <html lang="ka" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
         <Header />
         {children}
-        <Footer />
       </body>
     </html>
   );
