@@ -5,32 +5,32 @@ const About = () => {
     return (
         <main className={styles.main}>
             <section className={styles.intro}>
-                <p className={styles.eyebrow}>A NOTE FROM COMMON GOOD</p>
-                <h1>Thoughtful things for the everyday.</h1>
+                <p className={styles.eyebrow}>პროსტა მაღაზია / პატარა ამბები</p>
+                <h1>ყოველდღიურობა უკეთესია, როცა ერთმანეთს ვუზიარებთ.</h1>
                 <p className={styles.lead}>
-                    We believe the things around us should earn their place. So we gather
-                    useful pieces, little pleasures, and dependable favorites that make
-                    ordinary days feel a bit more considered.
+                    ეს არის პატარა სივრცე ფოტოებისთვის, ფიქრებისთვის და ამბებისთვის,
+                    რომლებიც ჩვეულებრივ დღეს განსაკუთრებულს ხდის. დაათვალიერე,
+                    დატოვე კეთილი კომენტარი და გაუზიარე შენი ამბავიც სხვებს.
                 </p>
-                <Link className={styles.shopLink} href="/products">
-                    Meet the collection <span aria-hidden="true">↗</span>
+                <Link className={styles.communityLink} href="/#feed">
+                    ამბების ნახვა <span aria-hidden="true">↗</span>
                 </Link>
             </section>
-            <section className={styles.values} aria-label="What guides our collection">
+            <section className={styles.values} aria-label="ჩვენი სივრცის პრინციპები">
                 <article className={styles.value}>
                     <span className={styles.valueNumber}>01</span>
-                    <h2>Choose with care</h2>
-                    <p>Every find should bring something useful, lovely, or lasting.</p>
+                    <h2>იყავი გულწრფელი</h2>
+                    <p>პატარა, ნამდვილი ამბები ყოველთვის საინტერესოა.</p>
                 </article>
                 <article className={styles.value}>
                     <span className={styles.valueNumber}>02</span>
-                    <h2>Keep it human</h2>
-                    <p>Good design is thoughtful, approachable, and made for real life.</p>
+                    <h2>გაუზიარე სხვებს</h2>
+                    <p>სასიამოვნო მომენტი კიდევ უფრო კარგია, როცა მას ვაზიარებთ.</p>
                 </article>
                 <article className={styles.value}>
                     <span className={styles.valueNumber}>03</span>
-                    <h2>Make room for good</h2>
-                    <p>A smaller, clearer collection makes finding a favorite easier.</p>
+                    <h2>იყავი კეთილი</h2>
+                    <p>ერთი თბილი კომენტარიც კი ვიღაცის დღეს ცვლის.</p>
                 </article>
             </section>
         </main>
