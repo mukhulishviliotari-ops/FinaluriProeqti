@@ -2,7 +2,7 @@
   max-width: var(--global-max-width);
   width: min(100% - 48px, var(--global-max-width));
   margin: 0 auto;
-  padding: 46px 0 84px;
+  padding: 54px 0 84px;
   font-family: var(--font-geist-sans), sans-serif;
 }
 
@@ -16,7 +16,7 @@
 
 .eyebrow {
   margin: 0 0 12px;
-  color: #63814a;
+  color: #536e38;
   font-size: 12px;
   font-weight: 800;
 }
@@ -24,9 +24,10 @@
 .intro h1 {
   max-width: 700px;
   color: #1c211a;
-  font-size: 48px;
-  font-weight: 750;
-  line-height: 1.05;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 54px;
+  font-weight: 500;
+  line-height: 1.02;
 }
 
 .introCopy {
@@ -47,7 +48,7 @@
 }
 
 .itemCount strong {
-  color: #e76d43;
+  color: #bd5938;
   font-size: 30px;
   font-variant-numeric: tabular-nums;
 }
@@ -86,7 +87,7 @@
   bottom: -1px;
   left: 0;
   height: 3px;
-  background: #e76d43;
+  background: #bd5938;
   content: "";
 }
 
@@ -117,7 +118,7 @@
   }
 
   .intro h1 {
-    font-size: 40px;
+    font-size: 43px;
   }
 
   .productListCont {
@@ -136,7 +137,7 @@
   }
 
   .intro h1 {
-    font-size: 34px;
+    font-size: 36px;
   }
 
   .introCopy {

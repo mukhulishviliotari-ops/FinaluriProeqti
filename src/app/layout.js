@@ -14,38 +14,19 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata = {
-  title: "CodeIT",
-  description: "This is our first next.js project",
+  title: {
+    default: "Good Things, Found | Common Good",
+    template: "%s | Common Good",
+  },
+  description:
+    "A thoughtful mix of useful pieces, small pleasures, and things worth keeping around.",
 };
-
-const linksArray = [
-  {
-    title: "Main",
-    path: "/",
-  },
-  {
-    title: "About",
-    path: "/about",
-  },
-  {
-    title: "Test page",
-    path: "/test-page",
-  },
-  {
-    title: "Todo App",
-    path: "/todo",
-  },
-  {
-    title: "Products",
-    path: "/products",
-  },
-];
 
 export default function RootLayout({ children }) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable}`}>
       <body>
-        <Header navigationData={linksArray} />
+        <Header />
         {children}
         <Footer />
       </body>

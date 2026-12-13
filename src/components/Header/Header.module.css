@@ -1,50 +1,85 @@
 .headerCont {
-  padding: 15px 20px;
+  position: relative;
+  z-index: 3;
   display: flex;
-  justify-content: space-between;
+  width: min(100% - 48px, var(--global-max-width));
+  min-height: 78px;
   align-items: center;
-  max-width: var(--global-max-width);
-  width: 90%;
+  justify-content: space-between;
   margin: 0 auto;
-  font-family: var(--font-geist-sans), sans-serif;
+  border-bottom: 1px solid #dfe2d7;
 }
 
-.navList {
+.logo {
   display: flex;
-  gap: 20px;
-  list-style-type: none;
-  white-space: nowrap;
-}
-.navItem {
-  color: black;
+  align-items: center;
+  gap: 10px;
+  color: #20281c;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 21px;
+  font-weight: 700;
   text-decoration: none;
 }
-.logo {
-  font-size: 25px;
+
+.logoMark {
+  display: grid;
+  width: 31px;
+  height: 31px;
+  border-radius: 50%;
+  background: #dbea7a;
+  color: #536e38;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 15px;
+  font-style: italic;
+  place-items: center;
 }
 
-@media (max-width: 700px) {
+.navCont {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+}
+
+.navItem {
+  color: #5d6457;
+  font-size: 12px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.navItem:hover { color: #b94f36; }
+
+.shopLink {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  gap: 18px;
+  padding: 0 13px;
+  background: #20281c;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 160ms ease;
+}
+
+.shopLink:hover { background: #536e38; }
+.shopLink span { color: #dbea7a; font-size: 16px; }
+
+@media (max-width: 540px) {
   .headerCont {
-    width: 92%;
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 14px;
-    padding: 14px 0 10px;
+    width: min(100% - 32px, var(--global-max-width));
+    min-height: 68px;
   }
 
-  .navCont,
-  .navList {
-    width: 100%;
-  }
+  .logo { gap: 7px; font-size: 18px; }
+  .logoMark { width: 28px; height: 28px; }
+  .navCont { gap: 15px; }
+  .navItem { font-size: 11px; }
+  .shopLink { min-height: 34px; gap: 8px; padding: 0 9px; font-size: 10px; }
+}
 
-  .navList {
-    gap: 22px;
-    overflow-x: auto;
-    padding-bottom: 4px;
-    scrollbar-width: none;
-  }
-
-  .navList::-webkit-scrollbar {
-    display: none;
-  }
+@media (max-width: 370px) {
+  .navCont { gap: 10px; }
+  .navCont > .navItem:first-child { display: none; }
 }

@@ -5,7 +5,13 @@ const year = new Date().getFullYear();
 
 const Footer = () => {
   return (
-    <footer className={styles.footerCont}>©All Right Reserved | {year}</footer>
+    <footer className={styles.footerCont}>
+      <div className={styles.footerInner}>
+        <span className={styles.footerBrand}>common good</span>
+        <p>Useful things. Chosen with care.</p>
+        <span className={styles.copyright}>© {year} Common Good</span>
+      </div>
+    </footer>
   );
 };
 

@@ -81,9 +81,10 @@
 .productInfoCont h1 {
   max-width: 580px;
   color: #1c211a;
-  font-size: 42px;
-  font-weight: 750;
-  line-height: 1.12;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 46px;
+  font-weight: 500;
+  line-height: 1.08;
 }
 
 .rating {
@@ -131,7 +132,7 @@
 }
 
 .availability {
-  color: #63814a;
+  color: #536e38;
   font-size: 13px;
   font-weight: 700;
 }
