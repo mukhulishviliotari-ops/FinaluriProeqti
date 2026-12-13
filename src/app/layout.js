@@ -14,10 +14,10 @@ const geistMono = Geist_Mono({
 
 export const metadata = {
   title: {
-    default: "პროსტა მაღაზია | პატარა ამბები",
-    template: "%s | პროსტა მაღაზია",
+    default: "ისქროლავე",
+    template: "%s | ლიზარდობა",
   },
-  description: "სურათები, ფიქრები და პატარა ამბები ყოველდღიურობიდან.",
+  description: "სურათები ",
 };
 
 export default function RootLayout({ children }) {

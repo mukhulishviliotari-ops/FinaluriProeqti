@@ -8,26 +8,35 @@
 
 :root {
   --global-max-width: 1200px;
-  --color-ink: #20281c;
-  --color-muted: #62685d;
-  --color-paper: #fbfbf7;
-  --color-line: #dfe2d7;
-  --color-citrus: #dbea7a;
-  --color-clay: #bd5938;
+  --page-width: 1120px;
+  --color-ink: #f0f1e9;
+  --color-muted: #b6baad;
+  --color-paper: #121613;
+  --color-surface: #1b211d;
+  --color-surface-raised: #242c26;
+  --color-line: #343c34;
+  --color-citrus: #090908;
+  --color-clay: #f18e78;
 }
 
 body {
   min-height: 100vh;
-  background: var(--color-paper);
+  background:
+    radial-gradient(ellipse at 50% -18%, rgb(77 99 65 / 19%), transparent 58%),
+    var(--color-paper);
   color: var(--color-ink);
-  font-family: var(--font-geist-sans), sans-serif;
+  font-family: var(--font-geist-sans), "Noto Sans Georgian", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection { background: var(--color-citrus); color: var(--color-ink); }
 
 a:focus-visible,
-button:focus-visible { outline: 2px solid var(--color-clay); outline-offset: 4px; }
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--color-citrus);
+  outline-offset: 4px;
+}
 
 .errorCont {
   display: flex;
@@ -39,12 +48,15 @@ button:focus-visible { outline: 2px solid var(--color-clay); outline-offset: 4px
 .errorCont button {
   cursor: pointer;
   padding: 10px 20px;
-  border-radius: 7px;
-  border: none;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
 }
 
 .errorCont button:hover {
-  background-color: aliceblue;
+  background-color: #0f100f;
+  border-color: #0f100e;
 }
 
 .loaderCont {

@@ -2,6 +2,7 @@
   width: min(100% - 48px, var(--global-max-width));
   margin: 0 auto;
   padding: 78px 0 30px;
+  color: #f0f1e9;
 }
 
 .intro {
@@ -12,14 +13,14 @@
 
 .eyebrow {
   margin-bottom: 20px;
-  color: #536e38;
+  color: #dbea7a;
   font-size: 11px;
   font-weight: 800;
   letter-spacing: 0.08em;
 }
 
 .intro h1 {
-  color: #20281c;
+  color: #f0f1e9;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 72px;
   font-weight: 500;
@@ -29,7 +30,7 @@
 .lead {
   max-width: 610px;
   margin: 24px auto 28px;
-  color: #62685d;
+  color: #b6baad;
   font-size: 16px;
   line-height: 1.8;
 }
@@ -41,33 +42,33 @@
   gap: 24px;
   padding: 0 18px;
   background: #dbea7a;
-  color: #20281c;
+  color: #202418;
   font-size: 12px;
   font-weight: 750;
   text-decoration: none;
 }
 
-.communityLink span { color: #bd5938; font-size: 17px; }
-.communityLink:hover { background: #cfe45b; }
+.communityLink span { color: #a74d38; font-size: 17px; }
+.communityLink:hover { background: #cbdc65; }
 
 .values {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
   margin-top: 100px;
-  border-top: 1px solid #dfe2d7;
+  border-top: 1px solid #353a31;
   padding-top: 28px;
 }
 
 .valueNumber {
-  color: #bd5938;
+  color: #ef8968;
   font-size: 11px;
   font-weight: 800;
 }
 
 .value h2 {
   margin-top: 17px;
-  color: #20281c;
+  color: #f0f1e9;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 25px;
   font-weight: 500;
@@ -76,7 +77,7 @@
 .value p {
   max-width: 290px;
   margin-top: 10px;
-  color: #62685d;
+  color: #b6baad;
   font-size: 13px;
   line-height: 1.7;
 }

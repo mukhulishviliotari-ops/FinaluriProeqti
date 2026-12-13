@@ -84,7 +84,7 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
         {imageAttempt < POST_IMAGES.length ? (
           <Image
             src={`https://images.unsplash.com/${imageId}?auto=format&fit=crop&w=1200&q=85`}
-            alt="beauty needs to capture"
+            alt={`პოსტი ${post.id}: ფოტოსურათი`}
             fill
             preload={post.id === 1 && imageAttempt === 0}
             unoptimized
