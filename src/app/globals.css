@@ -11,7 +11,7 @@
   --page-width: 1120px;
   --color-ink: #f0f1e9;
   --color-muted: #b6baad;
-  --color-paper: #121613;
+  --color-paper: #000000;
   --color-surface: #1b211d;
   --color-surface-raised: #242c26;
   --color-line: #343c34;
@@ -19,11 +19,22 @@
   --color-clay: #f18e78;
 }
 
+html[data-theme="light"] {
+  --color-ink: #111111;
+  --color-muted: #5f6368;
+  --color-paper: #ffffff;
+  --color-surface: #f7f7f7;
+  --color-surface-raised: #ffffff;
+  --color-line: #dfe3e8;
+}
+
+html,
+body {
+  background-color: var(--color-paper);
+}
+
 body {
   min-height: 100vh;
-  background:
-    radial-gradient(ellipse at 50% -18%, rgb(77 99 65 / 19%), transparent 58%),
-    var(--color-paper);
   color: var(--color-ink);
   font-family: var(--font-geist-sans), "Noto Sans Georgian", sans-serif;
   -webkit-font-smoothing: antialiased;
@@ -65,4 +76,64 @@ input:focus-visible {
 
 .notFoundCont {
   margin: 0 auto;
+}
+
+html[data-theme="light"] body {
+  background: #ffffff;
+  color: #111111;
+}
+
+html[data-theme="light"] header {
+  border-bottom-color: #e5e7eb;
+  background: rgb(255 255 255 / 94%);
+  color: #111111;
+}
+
+html[data-theme="light"] header a,
+html[data-theme="light"] header span {
+  color: #111111;
+}
+
+html[data-theme="light"] header a:hover,
+html[data-theme="light"] header a:focus-visible {
+  color: #111111;
+  background: #f0f1f3;
+}
+
+html[data-theme="light"] article,
+html[data-theme="light"] main,
+html[data-theme="light"] section {
+  color: #111111;
+}
+
+html[data-theme="light"] article {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 8%) !important;
+}
+
+html[data-theme="light"] article p,
+html[data-theme="light"] article strong,
+html[data-theme="light"] article span,
+html[data-theme="light"] article input,
+html[data-theme="light"] article button {
+  color: #111111;
+}
+
+html[data-theme="light"] article input::placeholder {
+  color: #777777;
+}
+
+html[data-theme="light"] article form,
+html[data-theme="light"] article .commentForm,
+html[data-theme="light"] article .postBody {
+  background: #ffffff;
+}
+
+html[data-theme="light"] article form {
+  border-color: #dfe3e8;
+}
+
+html[data-theme="light"] article button {
+  border-color: #dfe3e8;
 }

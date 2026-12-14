@@ -10,9 +10,8 @@
   padding-right: max(24px, calc((100vw - var(--page-width)) / 2));
   padding-left: max(24px, calc((100vw - var(--page-width)) / 2));
   margin: 0;
-  border-bottom: 1px solid rgb(219 234 122 / 12%);
-  background: rgb(18 22 19 / 94%);
-  backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(219, 234, 122, 0.162);
+  background-color: rgb(6, 6, 6);
 }
 
 .logo {
@@ -28,13 +27,10 @@
   transition: color 180ms ease;
 }
 
-.logo:hover { color: #dbea7a; }
+.logo:hover { color: #7a7cea; }
 
 .logoMark {
   display: grid;
-
-
-
   object-fit: cover;
   font-family: Georgia, "Times New Roman", serif;
   width:100px;
@@ -44,25 +40,44 @@
   transition: border-color 180ms ease, transform 180ms ease;
 }
 
-.logo:hover .logoMark { transform: rotate(-4deg); border-color: #dbea7a; }
+.logo:hover .logoMark { transform: rotate(-4deg); border-color: #7c7aea; }
 
 .navCont {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 20px;
 }
 
 .navItem {
   position: relative;
   padding: 11px 14px;
-  border-radius: 999px;
-  color: #b7beb3;
-  font-size: 13px;
+  border-radius: 599px;
+  color: #c2c6bf;
+  font-size: 23px;
   font-weight: 650;
   text-decoration: none;
   transition: color 180ms ease, background 180ms ease;
+  cursor: pointer;
 }
-
+.navButton{
+    background-color: #171717;
+    cursor:pointer;
+    width: 100px;
+    height: 40px;
+    border-radius: 200px;
+    color: #f0f1e9;
+    font-size: 20px;
+    border: 1px solid #fbfbfb;
+    inline-size:none;
+    transition: all 0.3s ease-in-out;
+}
+.navButton:hover{
+  transition: all 0.3s ease-in-out;
+    transform:scale(1.1);
+    border: 1px solid #e7e5fe;
+    background-color: #e7e5fe;
+    color: #171717;
+}
 .navItem:hover,
 .navItem:focus-visible { background: #252c23; color: #e8eddf; }
 
@@ -74,7 +89,7 @@
   margin-left: 8px;
   padding: 0 18px;
   border: 1px solid #dbea7a;
-  border-radius: 999px;
+  border-radius: 599px;
   background: #dbea7a;
   color: #1a2017;
   font-size: 12px;

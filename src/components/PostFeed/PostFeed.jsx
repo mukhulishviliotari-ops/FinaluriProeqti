@@ -159,7 +159,7 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
             id={`comment-${post.id}`}
             value={commentText}
             onChange={(event) => setCommentText(event.target.value)}
-            placeholder="დატოვე კეთილი კომენტარი..."
+            placeholder="არ დამაჰეითო"
           />
           <button type="submit" disabled={!commentText.trim()}>
             გაზიარება
@@ -213,7 +213,6 @@ export default function PostFeed({ initialPosts }) {
       <div className={styles.feedHeading}>
         <div>
           <p className={styles.eyebrow}>ლიზარდობა</p>
-          <h1>ისქროლავე</h1>
         </div>
         <span className={styles.feedCount}>{posts.length} პოსტი</span>
       </div>

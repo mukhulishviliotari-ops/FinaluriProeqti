@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import Bright from "@/components/BrightTheme/Bright";
 import styles from "./Header.module.css";
 
 function Header() {
@@ -18,9 +19,8 @@ function Header() {
       <nav className={styles.navCont} aria-label="მთავარი ნავიგაცია">
         <Link href="/" className={styles.navItem}>პოსტები</Link>
         <Link href="/about" className={styles.navItem}>ჩვენ შესახებ</Link>
-        <Link href="/#feed" className={styles.shopLink}>
-          პოსტები <span aria-hidden="true">↓</span>
-        </Link>
+        <Link href="/register" className={styles.navItem}>დარეგისტრირდი</Link>
+        <Bright />
       </nav>
     </header>
   );

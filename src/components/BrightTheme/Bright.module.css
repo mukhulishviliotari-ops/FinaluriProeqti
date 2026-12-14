@@ -1,0 +1,25 @@
+.navButton {
+  width: 100px;
+  height: 40px;
+  border: 1px solid #4a4a4a;
+  border-radius: 999px;
+  background: #171717;
+  color: #f8f8f8;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  transition: transform 180ms ease, background 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.navButton:hover {
+  transform: scale(1.05);
+  border-color: #111111;
+  background: #ffffff;
+  color: #111111;
+}
+
+:global(html[data-theme="light"]) .navButton {
+  border-color: #dedede;
+  background: #111111;
+  color: #ffffff;
+}
