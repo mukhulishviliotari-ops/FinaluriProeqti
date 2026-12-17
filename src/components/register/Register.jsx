@@ -1,37 +1,32 @@
 import styles from "./Register.module.css";
+import  Form  from "next/form";
+
 
 function Register() {
   
-  const username = "";
-  const email = "";
-  const password = "";
+//  let username = document.getElementById("username").value;
+//  let email = document.getElementById("email").value;
+//  let password = document.getElementById("password").value;
+//  const submit = document.getElementsByClassName("submitButton")[0];
 
-  const getUsername = (e) => {
-    setUsername(e.target.value);
-    if (e.target.value.length < 3) {
-        e.target.setCustomValidity("მომხმარებლის სახელი უნდა იყოს მინიმუმ 3 სიმბოლო");
-    };
-    if (e.target.value.length > 20) {
-        e.target.setCustomValidity("მომხმარებლის სახელი უნდა იყოს მაქსიმუმ 20 სიმბოლო");
-    } else {
-        e.target.setCustomValidity("");
-    }
-  };
-  
 
-  const getEmail = (e) => {
-    setEmail(e.target.value);
-  };
+// function submit (){
+ 
+// }
 
-  const getPassword = (e) => {
-    setPassword(e.target.value);
-  };
-console.log(username,email,password);
+//  const hash2 = await bcrypt.hash(myPlaintextPassword, saltRounds);
+//     // Store hash in your password DB.
+// })();
+
+    //  bcrypt.hash("userPassword", 10, funcrtion(err, hash) {
+   
+    //  }
+
   return (
     <main className={styles.main}>
       <section className={styles.card}>
         <h1 className={styles.title}>დარეგისტრირდი</h1>
-        <form className={styles.form}>
+        <Form className={styles.form}>
             <label htmlFor="username" className={styles.label}>
               მომხმარებლის სახელი
             </label>
@@ -62,7 +57,7 @@ console.log(username,email,password);
             <button type="submit" className={styles.submitButton}>
                 დარეგისტრირდი
             </button>
-          </form>
+          </Form>
       </section>
     </main>
   );
