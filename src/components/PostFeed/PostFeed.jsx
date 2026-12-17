@@ -149,7 +149,7 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
             aria-label={saved ? "შენახულებიდან წაშლა" : "პოსტის შენახვა"}
             aria-pressed={saved}
           >
-            <span aria-hidden="true">{saved ? "▣" : "▢"}</span>
+            <span aria-hidden="true">{saved ? "|_|" : "|||"}</span>
           </button>
         </div>
 

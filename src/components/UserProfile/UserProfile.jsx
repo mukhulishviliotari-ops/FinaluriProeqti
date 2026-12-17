@@ -44,7 +44,7 @@ export default function UserProfile({ username }) {
     <main className={styles.main}>
       <section className={styles.profile} aria-labelledby="profile-title">
         <p className={styles.eyebrow}>პირადი გვერდი</p>
-        <h1 id="profile-title">გამარჯობა, {user.username}</h1>
+        <h1 id="profile-title">გამარჯობა, {user.username}!</h1>
         <p>{user.email}</p>
         <button type="button" onClick={signOut}>გასვლა</button>
       </section>

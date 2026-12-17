@@ -1,8 +1,10 @@
 import styles from "./page.module.css";
 import Link from "next/link";
+import Footer from "@/components/Footer/Footer";
 
 const About = () => {
     return (
+        <>
         <main className={styles.main}>
             <section className={styles.intro}>
                 
@@ -25,6 +27,8 @@ const About = () => {
                 
             </section>
         </main>
+        <Footer />
+        </>
     );
 };
 

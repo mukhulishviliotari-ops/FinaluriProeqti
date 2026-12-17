@@ -1,12 +1,20 @@
 "use client";
 
-"use client";
-
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 import styles from "./Register.module.css";
-import  Form  from "next/form";
 
+const USERS_KEY = "lizard-users";
+const SESSION_KEY = "lizard-session";
+
+function readUsers() {
+  try {
+    const users = JSON.parse(localStorage.getItem(USERS_KEY) || "[]");
+    return Array.isArray(users) ? users : [];
+  } catch {
+    return [];
+  }
+}
 
 function Register() {
   const router = useRouter();
