@@ -1,0 +1,36 @@
+.main {
+  min-height: calc(100vh - 90px);
+  padding: 64px 20px;
+  background: #08111f;
+  color: #edf4ff;
+}
+
+.profile {
+  width: min(100%, 760px);
+  margin: 0 auto;
+  padding: 36px 0;
+  border-bottom: 1px solid #354b6b;
+}
+
+.eyebrow {
+  color: #8dbcf3;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.profile h1 {
+  font-size: 32px;
+}
+
+.profile button {
+  min-height: 42px;
+  margin-top: 20px;
+  padding: 0 18px;
+  border: 1px solid #86baf7;
+  border-radius: 3px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}

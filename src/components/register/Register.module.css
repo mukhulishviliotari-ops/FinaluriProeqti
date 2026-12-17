@@ -1,54 +1,103 @@
-body{
-    background:rgb(0, 0, 0);
-    color:white;
-    font-family: Georgia, "Times New Roman", serif;
+.main {
+    display: grid;
+    min-height: calc(100vh - 90px);
+    place-items: center;
+    padding: 48px 20px;
+    background: #08111f;
+    color: #edf4ff;
 }
 
-.main{
-    display:flex;
-    flex-direction:column;
-    background-color: #111111;
-    width:450px;
-    height:500px;
-    margin: 0 auto;
-    justify-content: center;
-    border-radius: 20px;
-    margin-top: 12%;
+.card {
+    width: min(100%, 440px);
+    padding: 40px;
+    border: 1px solid #293d5c;
+    background: #101d31;
 }
 
-.title{
-   
-    text-align:center;
+.eyebrow {
+    margin: 0 0 12px;
+    color: #8dbcf3;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.title {
+    margin: 0 0 28px;
     font-size: 30px;
     font-weight: 600;
-    margin-bottom: 20px;
-}
-.label{
-    font-size: 18px;
-    margin-bottom: 5px;
-    margin-left: 20px;
-}
-.input{
-    width: 90%;
-    padding: 10px;
-    margin-bottom: 20px;
-    border-radius: 5px;
-    border: none;
-    background-color: #222222;
-    color: white;
-    font-size: 18px;
-    margin-left: 20px;
 }
 
-.submitButton{
-    width: 87%;
-    padding: 10px;
-    border-radius: 10px;
-    border: none;
-    background-color: #6468c1;
-    color: white;
-    font-size: 20px;
+.form {
+    display: grid;
+    gap: 10px;
+}
+
+.label {
+    margin-top: 8px;
+    font-size: 14px;
+}
+
+.input {
+    width: 100%;
+    min-height: 46px;
+    padding: 10px 12px;
+    border: 1px solid #354b6b;
+    border-radius: 3px;
+    background: #0b1628;
+    color: inherit;
+    font: inherit;
+}
+
+.input:focus-visible,
+.submitButton:focus-visible,
+.modeButton:focus-visible {
+    outline: 2px solid #86baf7;
+    outline-offset: 3px;
+}
+
+.submitButton {
+    min-height: 48px;
+    margin-top: 12px;
+    border: 0;
+    border-radius: 3px;
+    background: #86baf7;
+    color: #091525;
+    font: inherit;
+    font-weight: 700;
     cursor: pointer;
-    margin-left: 20px;
+}
 
+.submitButton:disabled {
+    cursor: wait;
+    opacity: 0.7;
+}
+
+.modeButton {
+    margin-top: 18px;
+    padding: 0;
+    border: 0;
+    background: transparent;
+    color: #a8cefa;
+    font: inherit;
+    cursor: pointer;
+}
+
+.message {
+    margin: 4px 0;
+    color: #ffb4a9;
+    font-size: 14px;
+}
+
+.notice {
+    margin: 24px 0 0;
+    color: #9aacc5;
+    font-size: 12px;
+    line-height: 1.5;
+}
+
+@media (max-width: 520px) {
+    .card {
+        padding: 28px 22px;
+    }
 }

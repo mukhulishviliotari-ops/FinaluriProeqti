@@ -1,10 +1,10 @@
 .navButton {
   width: 100px;
   height: 40px;
-  border: 1px solid #4a4a4a;
+  border: 1px solid #354c6d;
   border-radius: 999px;
-  background: #171717;
-  color: #f8f8f8;
+  background: #13223a;
+  color: #edf4ff;
   cursor: pointer;
   font-size: 16px;
   font-weight: 700;
@@ -13,9 +13,9 @@
 
 .navButton:hover {
   transform: scale(1.05);
-  border-color: #111111;
-  background: #ffffff;
-  color: #111111;
+  border-color: #9ac8ff;
+  background: #9ac8ff;
+  color: #091525;
 }
 
 :global(html[data-theme="light"]) .navButton {

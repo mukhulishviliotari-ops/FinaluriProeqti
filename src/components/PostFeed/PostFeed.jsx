@@ -1,9 +1,10 @@
 "use client";
 
 import Image from "next/image";
-import { useEffect, useRef, useState } from "react";
+import { startTransition, useEffect, useRef, useState } from "react";
 import styles from "./PostFeed.module.css";
 
+const POSTS_STORAGE_KEY = "lizard-posts";
 const POST_IMAGES = [
   "photo-1470252649378-9c29740c9fa8",
   "photo-1490730141103-6cac27aaab94",
@@ -52,9 +53,13 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
   const [comments, setComments] = useState([]);
   const [commentText, setCommentText] = useState("");
   const [imageAttempt, setImageAttempt] = useState(0);
+  const [isEditing, setIsEditing] = useState(false);
+  const [title, setTitle] = useState(post.title);
+  const [body, setBody] = useState(post.body);
   const commentInput = useRef(null);
-  const imageId = POST_IMAGES[(post.id - 1 + imageAttempt) % POST_IMAGES.length];
-  const username = `reader_${String(post.userId).padStart(2, "0")}`;
+  const numericPostId = Number.isFinite(Number(post.id)) ? Number(post.id) : 1;
+  const imageId = POST_IMAGES[(numericPostId - 1 + imageAttempt) % POST_IMAGES.length];
+  const username = post.authorName || `reader_${String(post.userId).padStart(2, "0")}`;
 
   function addComment(event) {
     event.preventDefault();
@@ -65,19 +70,35 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
     setCommentText("");
   }
 
+  function saveEdit(event) {
+    event.preventDefault();
+    const nextTitle = title.trim();
+    const nextBody = body.trim();
+    if (!nextTitle || !nextBody) return;
+    post.onUpdate(post.id, { title: nextTitle, body: nextBody });
+    setIsEditing(false);
+  }
+
   return (
     <article className={styles.post}>
       <header className={styles.postHeader}>
         <div className={styles.author}>
           <span className={styles.avatar} aria-hidden="true">
-            {String(post.userId).padStart(2, "0")}
+            {post.authorName ? post.authorName.slice(0, 2).toUpperCase() : String(post.userId).padStart(2, "0")}
           </span>
           <div>
             <p className={styles.username}>{username}</p>
             <p className={styles.location}>პოსტი</p>
           </div>
         </div>
-        <span className={styles.moreButton} aria-hidden="true">···</span>
+        <div className={styles.postManagement}>
+          <button type="button" className={styles.editButton} onClick={() => setIsEditing((value) => !value)}>
+            {isEditing ? "გაუქმება" : "რედაქტირება"}
+          </button>
+          <button type="button" className={styles.deleteButton} onClick={() => post.onDelete(post.id)}>
+            წაშლა
+          </button>
+        </div>
       </header>
 
       <div className={styles.imageFrame}>
@@ -135,10 +156,22 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
         <p className={styles.reactionLine}>
           {liked ? "ეს პოსტი მოგეწონა" : "მოიწონე ეს პოსტი, თუ მოგეწონა"}
         </p>
-        <p className={styles.caption}>
-          <strong>{username}</strong> {post.title}
-        </p>
-        <p className={styles.postText}>{post.body}</p>
+        {isEditing ? (
+          <form className={styles.editForm} onSubmit={saveEdit}>
+            <label htmlFor={`title-${post.id}`}>სათაური</label>
+            <input id={`title-${post.id}`} value={title} onChange={(event) => setTitle(event.target.value)} maxLength={120} required />
+            <label htmlFor={`body-${post.id}`}>ტექსტი</label>
+            <textarea id={`body-${post.id}`} value={body} onChange={(event) => setBody(event.target.value)} rows={4} maxLength={1000} required />
+            <button type="submit" disabled={!title.trim() || !body.trim()}>შენახვა</button>
+          </form>
+        ) : (
+          <>
+            <p className={styles.caption}>
+              <strong>{username}</strong> {post.title}
+            </p>
+            <p className={styles.postText}>{post.body}</p>
+          </>
+        )}
 
         {comments.length > 0 && (
           <div className={styles.comments} aria-label="კომენტარები">
@@ -172,6 +205,10 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
 
 export default function PostFeed({ initialPosts }) {
   const [posts, setPosts] = useState(initialPosts);
+  const [isHydrated, setIsHydrated] = useState(false);
+  const [newTitle, setNewTitle] = useState("");
+  const [newBody, setNewBody] = useState("");
+  const [formMessage, setFormMessage] = useState("");
   const [likedPosts, setLikedPosts] = useState(() => new Set());
   const [savedPosts, setSavedPosts] = useState(() => new Set());
   const [isLoading, setIsLoading] = useState(false);
@@ -181,12 +218,33 @@ export default function PostFeed({ initialPosts }) {
   const nextStart = useRef(initialPosts.length);
   const requestInFlight = useRef(false);
 
+  useEffect(() => {
+    try {
+      const savedPosts = JSON.parse(localStorage.getItem(POSTS_STORAGE_KEY) || "null");
+      if (Array.isArray(savedPosts) && savedPosts.length > 0) {
+        const largestRemoteId = savedPosts.reduce((largest, post) => {
+          const id = Number(post.id);
+          return Number.isInteger(id) && id > largest ? id : largest;
+        }, 0);
+        nextStart.current = largestRemoteId;
+        startTransition(() => setPosts(savedPosts));
+      }
+    } catch {
+      localStorage.removeItem(POSTS_STORAGE_KEY);
+    }
+    startTransition(() => setIsHydrated(true));
+  }, []);
+
+  useEffect(() => {
+    if (isHydrated) localStorage.setItem(POSTS_STORAGE_KEY, JSON.stringify(posts));
+  }, [isHydrated, posts]);
+
   const requestMorePosts = () =>
     loadPostBatch({ requestInFlight, nextStart, setPosts, setIsLoading, setHasError, setHasMore });
 
   useEffect(() => {
     const target = sentinel.current;
-    if (!target || !hasMore) return;
+    if (!target || !hasMore || !isHydrated) return;
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -197,7 +255,41 @@ export default function PostFeed({ initialPosts }) {
     observer.observe(target);
 
     return () => observer.disconnect();
-  }, [hasMore, posts.length]);
+  }, [hasMore, isHydrated, posts.length]);
+
+  function createPost(event) {
+    event.preventDefault();
+    const title = newTitle.trim();
+    const body = newBody.trim();
+    if (!title || !body) return;
+
+    setPosts((currentPosts) => [
+      {
+        id: `local-${Date.now()}-${Math.random().toString(36).slice(2, 8)}`,
+        userId: 0,
+        authorName: "შენ",
+        title,
+        body,
+      },
+      ...currentPosts,
+    ]);
+    setNewTitle("");
+    setNewBody("");
+    setFormMessage("პოსტი შეიქმნა და ამ ბრაუზერში შეინახა.");
+  }
+
+  function updatePost(postId, changes) {
+    setPosts((currentPosts) => currentPosts.map((post) =>
+      post.id === postId ? { ...post, ...changes } : post,
+    ));
+    setFormMessage("ცვლილებები შენახულია.");
+  }
+
+  function deletePost(postId) {
+    if (!window.confirm("ნამდვილად გსურს ამ პოსტის წაშლა?")) return;
+    setPosts((currentPosts) => currentPosts.filter((post) => post.id !== postId));
+    setFormMessage("პოსტი წაიშალა.");
+  }
 
   function togglePost(setter, postId) {
     setter((currentItems) => {
@@ -217,11 +309,36 @@ export default function PostFeed({ initialPosts }) {
         <span className={styles.feedCount}>{posts.length} პოსტი</span>
       </div>
 
+      <form className={styles.createPost} onSubmit={createPost}>
+        <h2>ახალი პოსტი</h2>
+        <label htmlFor="new-post-title">სათაური</label>
+        <input
+          id="new-post-title"
+          value={newTitle}
+          onChange={(event) => setNewTitle(event.target.value)}
+          placeholder="პოსტის სათაური"
+          maxLength={120}
+          required
+        />
+        <label htmlFor="new-post-body">ტექსტი</label>
+        <textarea
+          id="new-post-body"
+          value={newBody}
+          onChange={(event) => setNewBody(event.target.value)}
+          placeholder="რას გაგვიზიარებ?"
+          rows={3}
+          maxLength={1000}
+          required
+        />
+        <button type="submit" disabled={!newTitle.trim() || !newBody.trim()}>გამოქვეყნება</button>
+        {formMessage && <p className={styles.formMessage} role="status">{formMessage}</p>}
+      </form>
+
       <div className={styles.posts}>
         {posts.map((post) => (
           <PostCard
             key={post.id}
-            post={post}
+            post={{ ...post, onUpdate: updatePost, onDelete: deletePost }}
             liked={likedPosts.has(post.id)}
             saved={savedPosts.has(post.id)}
             onLike={(postId) => togglePost(setLikedPosts, postId)}

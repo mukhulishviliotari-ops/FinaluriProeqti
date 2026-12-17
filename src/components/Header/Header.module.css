@@ -10,8 +10,8 @@
   padding-right: max(24px, calc((100vw - var(--page-width)) / 2));
   padding-left: max(24px, calc((100vw - var(--page-width)) / 2));
   margin: 0;
-  border-bottom: 1px solid rgba(219, 234, 122, 0.162);
-  background-color: rgb(6, 6, 6);
+  border-bottom: 1px solid rgb(112 163 226 / 22%);
+  background-color: rgb(8 17 31 / 96%);
 }
 
 .logo {
@@ -27,7 +27,7 @@
   transition: color 180ms ease;
 }
 
-.logo:hover { color: #7a7cea; }
+.logo:hover { color: #9ac8ff; }
 
 .logoMark {
   display: grid;
@@ -40,7 +40,7 @@
   transition: border-color 180ms ease, transform 180ms ease;
 }
 
-.logo:hover .logoMark { transform: rotate(-4deg); border-color: #7c7aea; }
+.logo:hover .logoMark { transform: rotate(-4deg); border-color: #79b4f7; }
 
 .navCont {
   display: flex;
@@ -79,7 +79,7 @@
     color: #171717;
 }
 .navItem:hover,
-.navItem:focus-visible { background: #252c23; color: #e8eddf; }
+.navItem:focus-visible { background: #1b2b44; color: #edf4ff; }
 
 .shopLink {
   display: inline-flex;
@@ -88,10 +88,10 @@
   gap: 13px;
   margin-left: 8px;
   padding: 0 18px;
-  border: 1px solid #dbea7a;
+  border: 1px solid #86baf7;
   border-radius: 599px;
-  background: #dbea7a;
-  color: #1a2017;
+  background: #86baf7;
+  color: #091525;
   font-size: 12px;
   font-weight: 700;
   text-decoration: none;
@@ -100,11 +100,11 @@
 
 .shopLink:hover {
   transform: translateY(-2px);
-  border-color: #f29a78;
-  background: #f29a78;
+  border-color: #b5d7ff;
+  background: #b5d7ff;
 }
 
-.shopLink span { color: #52623e; font-size: 16px; transition: transform 180ms ease; }
+.shopLink span { color: #243f63; font-size: 16px; transition: transform 180ms ease; }
 .shopLink:hover span { transform: translateY(2px); }
 
 @media (max-width: 540px) {
