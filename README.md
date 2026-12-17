@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ლიზარდობა
 
-## Getting Started
+ლიზარდობა პოსტების გასაზიარებელი პატარა სივრცეა. მთავარ გვერდზე შეგიძლია პოსტები დაათვალიერო, საკუთარი პოსტი დაამატო, შეცვალო ან წაშალო. ასევე შეგიძლია პოსტზე რეაქცია დატოვო, შეინახო და კომენტარი დაწერო.
 
-First, run the development server:
+## ბმულები
+
+- GitHub: [FinaluriProeqti](https://github.com/mukhulishviliotari-ops/FinaluriProeqti)
+- Netlify: [finaluriproeqti.netlify.app](https://finaluriproeqti.netlify.app)
+
+Netlify-ის მისამართი უკვე არსებობს, თუმცა ამჟამად იქ ძველი, ამ პროექტთან შეუსაბამო გვერდი ჩანს. ამ რეპოზიტორიის `stilebi` branch Netlify-ის არსებულ site-ს უნდა დაუკავშირდეს და production branch-ად `stilebi` უნდა აირჩეს. ამის შემდეგ ამ branch-ზე GitHub-ში ყოველი push ახალ deploy-ს ავტომატურად დაიწყებს და live ვერსიას განაახლებს.
+
+## გვერდები
+
+- `/` — პოსტების ნაკადი და პოსტების მართვა.
+- `/about` — პროექტისა და ავტორის შესახებ.
+- `/register` — რეგისტრაცია და შესვლა.
+- `/users/[username]` — მომხმარებლის პირადი გვერდი.
+
+## ლოკალურად გაშვება
+
+საჭიროა Node.js და npm.
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+გახსენი [http://localhost:3000](http://localhost:3000). Production build-ის შესამოწმებლად გაუშვი `npm run build`, ხოლო კოდის lint-ისთვის — `npm run lint`.
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+## როგორ მუშაობს
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+პირველი პოსტი სერვერზე იტვირთება JSONPlaceholder API-დან. დამატებითი პოსტები ბრაუზერში იტვირთება გვერდის ქვემოთ ჩასქროლვისას. თუ API მიუწვდომელია, გვერდი სათადარიგო პოსტს აჩვენებს.
 
-## Learn More
+პოსტების ცვლილებები, მოწონებები, შენახული პოსტები და კომენტარები `localStorage`-ში ინახება. ამიტომ მონაცემები გვერდის განახლების შემდეგაც ხელმისაწვდომია იმავე ბრაუზერში, მაგრამ სხვა მოწყობილობაზე არ სინქრონდება. JSONPlaceholder დემო API-ია და მასზე გაგზავნილი ცვლილებები მუდმივად არ ინახება.
 
-To learn more about Next.js, take a look at the following resources:
+რეგისტრაციის დემოში პაროლის hash bcrypt-ით იქმნება და მოწმდება სერვერულ route handler-ში. მომხმარებლის მონაცემები და hash ამ ბრაუზერის `localStorage`-ში ინახება. ეს სასწავლო მაგალითია და არა production ავტორიზაცია; რეალური აპისთვის საჭიროა სერვერული მონაცემთა ბაზა და დაცული სესია.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Netlify deploy
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+პროექტში `netlify.toml` უკვე განსაზღვრავს `npm run build` ბრძანებას. Netlify Next.js-ის App Router-ს ავტომატურად ამუშავებს.
 
-## Deploy on Vercel
+არსებული site-ის ავტომატური განახლებისთვის Netlify Dashboard-ში:
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. გახსენი `finaluriproeqti` site-ის **Project configuration → Build & deploy → Continuous deployment**.
+2. დაუკავშირე GitHub-ის `mukhulishviliotari-ops/FinaluriProeqti` რეპოზიტორია.
+3. Production branch-ად აირჩიე `stilebi`.
+4. შეინახე პარამეტრები და გაუშვი პირველი deploy.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+ამის შემდეგ `stilebi` branch-ზე push-ები Netlify-ზე ავტომატურად გამოქვეყნდება.

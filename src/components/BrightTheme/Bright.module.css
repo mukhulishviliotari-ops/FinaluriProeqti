@@ -1,0 +1,36 @@
+.navButton {
+  width: 100px;
+  height: 40px;
+  border: 1px solid #354c6d;
+  border-radius: 999px;
+  background: #13223a;
+  color: #edf4ff;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 700;
+  transition: transform 180ms ease, background 180ms ease, color 180ms ease, border-color 180ms ease;
+}
+
+.navButton:hover {
+  transform: scale(1.05);
+  border-color: #9ac8ff;
+  background: #9ac8ff;
+  color: #091525;
+}
+
+:global(html[data-theme="light"]) .navButton {
+  border-color: #dedede;
+  background: #111111;
+  color: #ffffff;
+}
+
+@media (max-width: 540px) {
+  .navButton {
+    width: auto;
+    min-width: 66px;
+    height: 34px;
+    padding: 0 8px;
+    font-size: 12px;
+    white-space: nowrap;
+  }
+}

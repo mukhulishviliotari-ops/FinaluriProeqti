@@ -2,26 +2,28 @@
   width: min(100% - 48px, var(--global-max-width));
   margin: 0 auto;
   padding: 78px 0 30px;
+  color: #edf4ff;
 }
-
+.profileImage{
+  margin:20px auto;
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 20px;
+}
 .intro {
   max-width: 760px;
   margin: 0 auto;
   text-align: center;
 }
 
-.eyebrow {
-  margin-bottom: 20px;
-  color: #536e38;
-  font-size: 11px;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-}
 
 .intro h1 {
-  color: #20281c;
+  margin-top: -20px;
+  color: #edf4ff;
   font-family: Georgia, "Times New Roman", serif;
-  font-size: 72px;
+  font-size: 68px;
   font-weight: 500;
   line-height: 1;
 }
@@ -29,8 +31,8 @@
 .lead {
   max-width: 610px;
   margin: 24px auto 28px;
-  color: #62685d;
-  font-size: 16px;
+  color: #a9bad1;
+  font-size: 22px;
   line-height: 1.8;
 }
 
@@ -40,34 +42,34 @@
   align-items: center;
   gap: 24px;
   padding: 0 18px;
-  background: #dbea7a;
-  color: #20281c;
-  font-size: 12px;
+  background: #315d91;
+  color: #f1f7ff;
+  font-size: 22px;
   font-weight: 750;
   text-decoration: none;
 }
 
-.communityLink span { color: #bd5938; font-size: 17px; }
-.communityLink:hover { background: #cfe45b; }
+.communityLink span { color: #f7f7f7; font-size: 17px; }
+.communityLink:hover { background: #4077b7; }
 
 .values {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
   gap: 30px;
   margin-top: 100px;
-  border-top: 1px solid #dfe2d7;
+  border-top: 1px solid #293d5c;
   padding-top: 28px;
 }
 
 .valueNumber {
-  color: #bd5938;
+  color: #86baf7;
   font-size: 11px;
   font-weight: 800;
 }
 
 .value h2 {
   margin-top: 17px;
-  color: #20281c;
+  color: #edf4ff;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 25px;
   font-weight: 500;
@@ -76,10 +78,14 @@
 .value p {
   max-width: 290px;
   margin-top: 10px;
-  color: #62685d;
+  color: #a9bad1;
   font-size: 13px;
   line-height: 1.7;
 }
+
+
+/* shefasebis varskvlavevis stilebi */
+
 
 @media (max-width: 640px) {
   .main { width: min(100% - 32px, var(--global-max-width)); padding-top: 58px; }
@@ -87,4 +93,8 @@
   .lead { font-size: 15px; }
   .values { grid-template-columns: 1fr; gap: 25px; margin-top: 66px; }
   .value h2 { margin-top: 8px; }
+}
+
+@media (max-width: 370px) {
+  .intro h1 { font-size: 36px; line-height: 1.15; overflow-wrap: anywhere; }
 }

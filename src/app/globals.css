@@ -8,26 +8,55 @@
 
 :root {
   --global-max-width: 1200px;
-  --color-ink: #20281c;
-  --color-muted: #62685d;
-  --color-paper: #fbfbf7;
-  --color-line: #dfe2d7;
-  --color-citrus: #dbea7a;
-  --color-clay: #bd5938;
+  --page-width: 1120px;
+  --color-ink: #edf4ff;
+  --color-muted: #a9bad1;
+  --color-paper: #08111f;
+  --color-surface: #101d31;
+  --color-surface-raised: #192a43;
+  --color-line: #293d5c;
+  --color-citrus: #86baf7;
+  --color-clay: #f18e78;
+}
+
+html[data-theme="light"] {
+  --color-ink: #111111;
+  --color-muted: #5f6368;
+  --color-paper: #ffffff;
+  --color-surface: #f7f7f7;
+  --color-surface-raised: #ffffff;
+  --color-line: #dfe3e8;
+}
+
+html,
+body {
+  background-color: var(--color-paper);
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
 }
 
 body {
   min-height: 100vh;
-  background: var(--color-paper);
   color: var(--color-ink);
-  font-family: var(--font-geist-sans), sans-serif;
+  font-family: var(--font-geist-sans), "Noto Sans Georgian", sans-serif;
   -webkit-font-smoothing: antialiased;
 }
 
 ::selection { background: var(--color-citrus); color: var(--color-ink); }
 
 a:focus-visible,
-button:focus-visible { outline: 2px solid var(--color-clay); outline-offset: 4px; }
+button:focus-visible,
+input:focus-visible {
+  outline: 2px solid var(--color-citrus);
+  outline-offset: 4px;
+}
 
 .errorCont {
   display: flex;
@@ -39,12 +68,15 @@ button:focus-visible { outline: 2px solid var(--color-clay); outline-offset: 4px
 .errorCont button {
   cursor: pointer;
   padding: 10px 20px;
-  border-radius: 7px;
-  border: none;
+  border: 1px solid var(--color-line);
+  border-radius: 999px;
+  background: var(--color-surface-raised);
+  color: var(--color-ink);
 }
 
 .errorCont button:hover {
-  background-color: aliceblue;
+  background-color: #1a2a42;
+  border-color: #314b70;
 }
 
 .loaderCont {
@@ -53,4 +85,64 @@ button:focus-visible { outline: 2px solid var(--color-clay); outline-offset: 4px
 
 .notFoundCont {
   margin: 0 auto;
+}
+
+html[data-theme="light"] body {
+  background: #ffffff;
+  color: #111111;
+}
+
+html[data-theme="light"] header {
+  border-bottom-color: #e5e7eb;
+  background: rgb(255 255 255 / 94%);
+  color: #111111;
+}
+
+html[data-theme="light"] header a,
+html[data-theme="light"] header span {
+  color: #111111;
+}
+
+html[data-theme="light"] header a:hover,
+html[data-theme="light"] header a:focus-visible {
+  color: #111111;
+  background: #f0f1f3;
+}
+
+html[data-theme="light"] article,
+html[data-theme="light"] main,
+html[data-theme="light"] section {
+  color: #111111;
+}
+
+html[data-theme="light"] article {
+  border: 1px solid #e5e7eb;
+  background: #ffffff;
+  box-shadow: 0 12px 32px rgb(0 0 0 / 8%) !important;
+}
+
+html[data-theme="light"] article p,
+html[data-theme="light"] article strong,
+html[data-theme="light"] article span,
+html[data-theme="light"] article input,
+html[data-theme="light"] article button {
+  color: #111111;
+}
+
+html[data-theme="light"] article input::placeholder {
+  color: #777777;
+}
+
+html[data-theme="light"] article form,
+html[data-theme="light"] article .commentForm,
+html[data-theme="light"] article .postBody {
+  background: #ffffff;
+}
+
+html[data-theme="light"] article form {
+  border-color: #dfe3e8;
+}
+
+html[data-theme="light"] article button {
+  border-color: #dfe3e8;
 }
