@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ლიზარდობა
 
-## Getting Started
+ლიზარდობა პოსტების გაზიარების პატარა სივრცეა. მთავარ გვერდზე პოსტები JSONPlaceholder-იდან იტვირთება; შეგიძლია შექმნა საკუთარი პოსტიც, შეცვალო ან წაშალო. მოწონებები, შენახული პოსტები და კომენტარები ამავე ბრაუზერში რჩება.
 
-First, run the development server:
+## ბმულები
+
+- GitHub: [FinaluriProeqti](https://github.com/mukhulishviliotari-ops/FinaluriProeqti)
+- ცოცხალი ვერსია: ჯერ არ არის გამოქვეყნებული. Vercel/Netlify deployment-ისთვის საჭიროა ანგარიშთან დაკავშირება.
+
+Vercel-ზე გამოქვეყნებისთვის, ანგარიშში შესვლის შემდეგ გაუშვი:
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npx vercel login
+npx vercel --prod
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## გვერდები
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+- `/` — პოსტების ნაკადი, ახალი პოსტის შექმნა, რედაქტირება და წაშლა.
+- `/about` — პროექტისა და ავტორის შესახებ.
+- `/register` — რეგისტრაცია და შესვლა.
+- `/users/[username]` — მომხმარებლის პირადი გვერდი.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## ლოკალურად გაშვება
 
-## Learn More
+საჭიროა Node.js და npm.
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm install
+npm run dev
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+გახსენი [http://localhost:3000](http://localhost:3000). Production build-ის შესამოწმებლად გამოიყენე `npm run build`, ხოლო lint-ისთვის — `npm run lint`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## როგორ მუშაობს
 
-## Deploy on Vercel
+პირველი პოსტი სერვერზე იტვირთება, ხოლო დანარჩენი პოსტები ბრაუზერში, გვერდის ქვემოთ ჩასქროლვისას. თუ პოსტების API მიუწვდომელია, მთავარი გვერდი სათადარიგო პოსტს აჩვენებს.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+პოსტების ცვლილებები, მოწონებები, შენახული პოსტები და კომენტარები `localStorage`-ში ინახება. ამიტომ ისინი იმავე ბრაუზერში გვერდის განახლების შემდეგაც ხელმისაწვდომია, მაგრამ სხვა მოწყობილობაზე არ სინქრონდება. JSONPlaceholder დემო API-ია და მასზე გაგზავნილი ცვლილებები რეალურ მონაცემთა ბაზაში არ ინახება.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+რეგისტრაციის დემოში პაროლის hash bcrypt-ით იქმნება და შემოწმებაც სერვერულ route handler-ში ხდება. მომხმარებლის ჩანაწერი და hash ბრაუზერის `localStorage`-ში ინახება, ამიტომ ეს სასწავლო მაგალითია და არა production ავტორიზაციის სისტემა. რეალური აპისთვის საჭიროა სერვერული მონაცემთა ბაზა და დაცული სესია.

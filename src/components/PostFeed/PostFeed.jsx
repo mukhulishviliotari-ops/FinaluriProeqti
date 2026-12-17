@@ -5,6 +5,9 @@ import { startTransition, useEffect, useRef, useState } from "react";
 import styles from "./PostFeed.module.css";
 
 const POSTS_STORAGE_KEY = "lizard-posts";
+const LIKED_STORAGE_KEY = "lizard-liked-posts";
+const SAVED_STORAGE_KEY = "lizard-saved-posts";
+const COMMENTS_STORAGE_KEY = "lizard-comments";
 const POST_IMAGES = [
   "photo-1470252649378-9c29740c9fa8",
   "photo-1490730141103-6cac27aaab94",
@@ -49,8 +52,7 @@ async function loadPostBatch({
   }
 }
 
-function PostCard({ post, liked, saved, onLike, onSave }) {
-  const [comments, setComments] = useState([]);
+function PostCard({ post, liked, saved, comments, onLike, onSave, onAddComment }) {
   const [commentText, setCommentText] = useState("");
   const [imageAttempt, setImageAttempt] = useState(0);
   const [isEditing, setIsEditing] = useState(false);
@@ -66,7 +68,7 @@ function PostCard({ post, liked, saved, onLike, onSave }) {
     const comment = commentText.trim();
     if (!comment) return;
 
-    setComments((currentComments) => [...currentComments, comment]);
+    onAddComment(post.id, comment);
     setCommentText("");
   }
 
@@ -211,6 +213,7 @@ export default function PostFeed({ initialPosts }) {
   const [formMessage, setFormMessage] = useState("");
   const [likedPosts, setLikedPosts] = useState(() => new Set());
   const [savedPosts, setSavedPosts] = useState(() => new Set());
+  const [commentsByPost, setCommentsByPost] = useState({});
   const [isLoading, setIsLoading] = useState(false);
   const [hasError, setHasError] = useState(false);
   const [hasMore, setHasMore] = useState(true);
@@ -221,23 +224,42 @@ export default function PostFeed({ initialPosts }) {
   useEffect(() => {
     try {
       const savedPosts = JSON.parse(localStorage.getItem(POSTS_STORAGE_KEY) || "null");
-      if (Array.isArray(savedPosts) && savedPosts.length > 0) {
+      if (Array.isArray(savedPosts)) {
         const largestRemoteId = savedPosts.reduce((largest, post) => {
           const id = Number(post.id);
           return Number.isInteger(id) && id > largest ? id : largest;
         }, 0);
         nextStart.current = largestRemoteId;
         startTransition(() => setPosts(savedPosts));
+        if (savedPosts.length === 0) startTransition(() => setHasMore(false));
+      }
+
+      const savedLikes = JSON.parse(localStorage.getItem(LIKED_STORAGE_KEY) || "[]");
+      if (Array.isArray(savedLikes)) startTransition(() => setLikedPosts(new Set(savedLikes)));
+
+      const savedMarkers = JSON.parse(localStorage.getItem(SAVED_STORAGE_KEY) || "[]");
+      if (Array.isArray(savedMarkers)) startTransition(() => setSavedPosts(new Set(savedMarkers)));
+
+      const savedComments = JSON.parse(localStorage.getItem(COMMENTS_STORAGE_KEY) || "{}");
+      if (savedComments && typeof savedComments === "object" && !Array.isArray(savedComments)) {
+        startTransition(() => setCommentsByPost(savedComments));
       }
     } catch {
       localStorage.removeItem(POSTS_STORAGE_KEY);
+      localStorage.removeItem(LIKED_STORAGE_KEY);
+      localStorage.removeItem(SAVED_STORAGE_KEY);
+      localStorage.removeItem(COMMENTS_STORAGE_KEY);
     }
     startTransition(() => setIsHydrated(true));
   }, []);
 
   useEffect(() => {
-    if (isHydrated) localStorage.setItem(POSTS_STORAGE_KEY, JSON.stringify(posts));
-  }, [isHydrated, posts]);
+    if (!isHydrated) return;
+    localStorage.setItem(POSTS_STORAGE_KEY, JSON.stringify(posts));
+    localStorage.setItem(LIKED_STORAGE_KEY, JSON.stringify([...likedPosts]));
+    localStorage.setItem(SAVED_STORAGE_KEY, JSON.stringify([...savedPosts]));
+    localStorage.setItem(COMMENTS_STORAGE_KEY, JSON.stringify(commentsByPost));
+  }, [isHydrated, posts, likedPosts, savedPosts, commentsByPost]);
 
   const requestMorePosts = () =>
     loadPostBatch({ requestInFlight, nextStart, setPosts, setIsLoading, setHasError, setHasMore });
@@ -300,6 +322,13 @@ export default function PostFeed({ initialPosts }) {
     });
   }
 
+  function addComment(postId, comment) {
+    setCommentsByPost((currentComments) => ({
+      ...currentComments,
+      [postId]: [...(currentComments[postId] || []), comment],
+    }));
+  }
+
   return (
     <section className={styles.feed} id="feed" aria-label="საერთო პოსტების ნაკადი">
       <div className={styles.feedHeading}>
@@ -341,8 +370,10 @@ export default function PostFeed({ initialPosts }) {
             post={{ ...post, onUpdate: updatePost, onDelete: deletePost }}
             liked={likedPosts.has(post.id)}
             saved={savedPosts.has(post.id)}
+            comments={commentsByPost[post.id] || []}
             onLike={(postId) => togglePost(setLikedPosts, postId)}
             onSave={(postId) => togglePost(setSavedPosts, postId)}
+            onAddComment={addComment}
           />
         ))}
       </div>

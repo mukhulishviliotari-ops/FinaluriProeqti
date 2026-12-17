@@ -94,3 +94,7 @@
   .values { grid-template-columns: 1fr; gap: 25px; margin-top: 66px; }
   .value h2 { margin-top: 8px; }
 }
+
+@media (max-width: 370px) {
+  .intro h1 { font-size: 36px; line-height: 1.15; overflow-wrap: anywhere; }
+}

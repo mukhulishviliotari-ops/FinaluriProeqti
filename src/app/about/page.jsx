@@ -1,5 +1,6 @@
 import styles from "./page.module.css";
 import Link from "next/link";
+import Image from "next/image";
 import Footer from "@/components/Footer/Footer";
 
 const About = () => {
@@ -9,7 +10,14 @@ const About = () => {
             <section className={styles.intro}>
                 
                 <h1>მე ვარ ოთო მუხულიშვილი</h1>
-                <img className={styles.profileImage} src="/profile.jpg" alt="Profile picture of Oto Mukhulishvili" />
+                <Image
+                    className={styles.profileImage}
+                    src="/profile.jpg"
+                    alt="ოთო მუხულიშვილის პროფილის ფოტო"
+                    width={200}
+                    height={200}
+                    loading="eager"
+                />
                 <p className={styles.lead}>
                     ეს არის ფინალუქი პროექტი რომლეიც შეიქმნა 2026 წლის დეკემბერში. მოცემული აპლიკაციის მიზანია 
                     მოაწოდოს პოსტები აღებული api ლინკიდან და ჩატვირტოს მთავარ გგვერძე,ასევე უზრუნველყოს და დაიმახსოვროს მომხმარებლის მოწონებული,დაკომენტარებული
